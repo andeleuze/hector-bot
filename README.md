@@ -25,6 +25,15 @@ cp .env.example .env   # remplir GEMINI_API_KEY + TELEGRAM_BOT_TOKEN (+ allowlis
 uv run python -m hector
 ```
 
+Sur **Windows** (sans `uv`), le venv place les exécutables dans `Scripts\`
+et non `bin/` :
+
+```powershell
+python -m venv .venv; .venv\Scripts\pip install -e .
+copy .env.example .env   # remplir GEMINI_API_KEY + TELEGRAM_BOT_TOKEN (+ allowlist)
+.venv\Scripts\python -m hector
+```
+
 ⚠️ **Un seul long-poller par token** : ne lance jamais deux Hector en même
 temps (manuel + service), Telegram renverrait des 409.
 
