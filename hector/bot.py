@@ -1,8 +1,8 @@
 """The Telegram bridge: long-poll loop, per-chat memory, GPS position, QR codes.
 
-Extracted from palamedes.telegram_protec. Text in, text out (+ a QR photo when
-the answer carries exactly one Google Maps link). The allowlist is the security
-model: unknown chats get a refusal quoting their chat id (the onboarding path).
+Text in, text out (+ a QR photo when the answer carries exactly one Google Maps
+link). The allowlist is the security model: unknown chats get a refusal quoting
+their chat id (the onboarding path).
 """
 
 import asyncio

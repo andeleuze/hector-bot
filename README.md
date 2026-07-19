@@ -8,10 +8,10 @@ restriction est appliquée dans le code (whitelist d'outils + whitelist de
 catégories), pas seulement dans le prompt.
 
 Aucune base de données : le bot sert les snapshots **`data/structures.json`**
-(532 structures avec leurs coordonnées) et **`data/schedule.json`** (programme
-des 4 catégories), embarqués dans le repo. Les distances sont calculées en
-Python (haversine — à vol d'oiseau, comme annoncé aux utilisateurs). Il ne lui
-faut que :
+(structures du site avec leurs coordonnées) et **`data/schedule.json`**
+(programme des 4 catégories), embarqués dans le repo — c'est l'unique source de
+vérité. Les distances sont calculées en Python (haversine — à vol d'oiseau,
+comme annoncé aux utilisateurs). Il ne lui faut que :
 
 - une clé API Gemini ;
 - un token de bot Telegram (@BotFather).
@@ -39,14 +39,18 @@ journalctl --user -u hector-bot -f
 
 ## Mettre à jour les données (structures / programme)
 
-Les JSON sont des instantanés. Pour les régénérer depuis la base Palamedes
-(seul moment où une base est nécessaire) :
+Les données vivent uniquement dans `data/*.json` (aucune base). Les structures
+se mettent à jour depuis les couches uMap du festival via
+`scripts/import_umap.py` (une couche = un type ; réimporter remplace ce type) :
 
 ```bash
-DATABASE_URL=postgresql://… uv run --with psycopg2-binary --with sqlalchemy \
-    python scripts/export_data.py
+UMAP_COOKIE='csrftoken=…; cf_clearance=…' uv run python scripts/import_umap.py \
+    --url https://umap.…/fr/datalayer/<id>/<uuid>/ --type toilets
 systemctl --user restart hector-bot   # recharge les snapshots
 ```
+
+`data/schedule.json` (le programme) est un instantané édité directement. Après
+toute modification d'un JSON, relancer le service pour recharger les snapshots.
 
 ## Onboarding d'un secouriste
 

@@ -1,15 +1,13 @@
 """Hector's four read-only tools, served from the bundled JSON snapshots.
 
-No database: `data/structures.json` and `data/schedule.json` (produced by
-scripts/export_data.py from the Palamedes DB) are loaded at import time and
-everything is computed in Python. Distances are great-circle (haversine) —
-straight-line "à vol d'oiseau", which is exactly what the bot announces. For
-polygonal structures the exported point is the centroid, so distances are to
-the centre rather than the nearest edge (a fine approximation at site scale).
+No database of any kind: `data/structures.json` and `data/schedule.json` are the
+single source of truth, loaded at import time, and everything is computed in
+Python. Distances are great-circle (haversine) — straight-line "à vol
+d'oiseau", which is exactly what the bot announces. For polygonal structures the
+stored point is the centroid, so distances are to the centre rather than the
+nearest edge (a fine approximation at site scale).
 
-Same tool names / argument shapes / result shapes as the Palamedes originals,
-so the prompt guidance carries over unchanged. The festival_schedule category
-allowlist is enforced HERE, in code.
+The festival_schedule category allowlist is enforced HERE, in code.
 """
 
 import json

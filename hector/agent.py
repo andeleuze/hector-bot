@@ -1,10 +1,10 @@
-"""Hector's Gemini function-calling turn (trimmed from palamedes.alfred_core).
+"""Hector's Gemini function-calling turn.
 
 One turn = loop Gemini + tool calls until a text reply (max MAX_STEPS hops).
-Raw Gemini REST via httpx, no SDK. IMPORTANT invariant kept from the parent
-project: the model's function-call turn is echoed back VERBATIM — functionCall
-parts carry a `thoughtSignature` Gemini requires to be returned (a rebuilt part
-without it gets a 400).
+Raw Gemini REST via httpx, no SDK. IMPORTANT invariant: the model's
+function-call turn is echoed back VERBATIM — functionCall parts carry a
+`thoughtSignature` Gemini requires to be returned (a rebuilt part without it
+gets a 400).
 """
 
 import logging
