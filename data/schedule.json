@@ -1,0 +1,2249 @@
+[
+ {
+  "category": "as_festivalier",
+  "name": "DÉCO CHÂTEAU",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-06-15T10:00:00+00:00",
+  "end_utc": "2026-07-25T10:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "Tiré  de charrue (devant le  #  charrues)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-15T16:00:00+00:00",
+  "end_utc": null
+ },
+ {
+  "category": "restauration",
+  "name": "CAMPINGS BÉNÉVOLES - Petit-déjeuner",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-16T06:00:00+00:00",
+  "end_utc": "2026-07-16T10:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "VILLAGE CAMPING",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-16T08:00:00+00:00",
+  "end_utc": "2026-07-16T16:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION - MASSAGES",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-16T08:00:00+00:00",
+  "end_utc": "2026-07-16T20:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "CAMPINGS FESTIVALIERS - Moneiz",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-16T08:00:00+00:00",
+  "end_utc": "2026-07-16T20:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BAR JARDIN DES BÉNÉVOLES — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-16T09:00:00+00:00",
+  "end_utc": "2026-07-16T22:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "STANDARD FESTIVAL (2545)",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-16T09:00:00+00:00",
+  "end_utc": "2026-07-16T19:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "RESTO JARDIN DES BÉNÉVOLES — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-16T09:30:00+00:00",
+  "end_utc": "2026-07-16T22:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "JEUX BRETONS",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-16T09:30:00+00:00",
+  "end_utc": "2026-07-16T18:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "CAMPINGS FESTIVALIERS - Restauration (Snack/bar)",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-16T09:30:00+00:00",
+  "end_utc": "2026-07-16T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION - VHSS",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-16T10:00:00+00:00",
+  "end_utc": "2026-07-16T12:00:00+00:00"
+ },
+ {
+  "category": "site_festival",
+  "name": "PARK CHÂTEAU et JARDIN",
+  "zone": "HORAIRES GÉNÉRAUX",
+  "start_utc": "2026-07-16T10:00:00+00:00",
+  "end_utc": "2026-07-16T23:30:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION - ZONE SLURP + GRAILLE + A TABLE — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-16T10:00:00+00:00",
+  "end_utc": "2026-07-16T22:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "SNACK + BAR — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-16T10:00:00+00:00",
+  "end_utc": "2026-07-16T22:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION PARK",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-16T10:00:00+00:00",
+  "end_utc": "2026-07-16T22:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION - Burger&Co, Crêperie, Lichouserie du park, bar du park) — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-16T10:00:00+00:00",
+  "end_utc": "2026-07-16T22:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "CAMPINGS BÉNÉVOLES - Chargement portable (matin)",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-16T10:00:00+00:00",
+  "end_utc": "2026-07-16T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ACCUEIL PSH (WEFIT)",
+  "zone": "ZONE EXTÉRIEURE",
+  "start_utc": "2026-07-16T11:00:00+00:00",
+  "end_utc": "2026-07-16T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "POINT INFO / OBJETS TROUVÉS",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-16T11:30:00+00:00",
+  "end_utc": "2026-07-17T00:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "LANGUE BRETONNE (stand mobile / ponctuel)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-16T11:30:00+00:00",
+  "end_utc": "2026-07-16T16:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION - SENSIBILISATION PREVENTION",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-16T12:00:00+00:00",
+  "end_utc": "2026-07-16T15:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ENGIE (stand partenaire)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-16T12:00:00+00:00",
+  "end_utc": "2026-07-16T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "FRANCE NATURE ENVIRONNEMENT",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-16T12:00:00+00:00",
+  "end_utc": "2026-07-16T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "LE TÉLÉGRAMME (stand partenaire)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-16T12:00:00+00:00",
+  "end_utc": "2026-07-16T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "OFFICE DU TOURISME",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-16T12:00:00+00:00",
+  "end_utc": "2026-07-16T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "OUEST-FRANCE (stand partenaire)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-16T12:00:00+00:00",
+  "end_utc": "2026-07-16T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ALPINE (stand partenaire)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-16T12:00:00+00:00",
+  "end_utc": "2026-07-16T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "MERCHANDISING ARTISTES",
+  "zone": "SITE - ZONE GRALL",
+  "start_utc": "2026-07-16T12:00:00+00:00",
+  "end_utc": "2026-07-16T23:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "KLUB",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-16T12:00:00+00:00",
+  "end_utc": "2026-07-16T23:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "LABEL CHARRUES / LECLERC (stand partenaire)",
+  "zone": "SITE - ZONE GRALL",
+  "start_utc": "2026-07-16T12:30:00+00:00",
+  "end_utc": "2026-07-16T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "TERRE DE BREIZH (stand partenaire)",
+  "zone": "SITE - ZONE GRALL",
+  "start_utc": "2026-07-16T12:30:00+00:00",
+  "end_utc": "2026-07-16T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "DEEZER (stand partenaire)",
+  "zone": "SITE - ZONE GRALL",
+  "start_utc": "2026-07-16T12:30:00+00:00",
+  "end_utc": "2026-07-16T19:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "SITE - ZONE GWERNIG",
+  "start_utc": "2026-07-16T12:30:00+00:00",
+  "end_utc": "2026-07-16T21:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "GLOBAL CHAGER (stand partenaire)",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-16T12:30:00+00:00",
+  "end_utc": "2026-07-16T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "CHANGEONS LES RÈGLES",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-16T12:30:00+00:00",
+  "end_utc": "2026-07-16T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "STAND PRÉVENTION VHSS",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-16T12:30:00+00:00",
+  "end_utc": "2026-07-17T00:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "ESPACE DISQUE D'ARGENT - Bistrot de Kerampuilh + Bar à champagne + Bar à cocktails — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "ESPACE VIP",
+  "start_utc": "2026-07-16T12:30:00+00:00",
+  "end_utc": "2026-07-16T23:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "BOUTIK SITE — (fin du créneau bénévole 30 min après fermeture) fin du créneau du dimanche 00h30  inventaire à partir de 23h 30",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-16T12:30:00+00:00",
+  "end_utc": "2026-07-16T22:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Boréal Sound System (QU4DR4NT)",
+  "zone": "Esplanade",
+  "start_utc": "2026-07-16T12:30:00+00:00",
+  "end_utc": "2026-07-16T21:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION - dont La Mordue — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "SITE - ZONE GRALL",
+  "start_utc": "2026-07-16T12:30:00+00:00",
+  "end_utc": "2026-07-16T23:00:00+00:00"
+ },
+ {
+  "category": "site_festival",
+  "name": "SITE",
+  "zone": "HORAIRES GÉNÉRAUX",
+  "start_utc": "2026-07-16T12:30:00+00:00",
+  "end_utc": "2026-07-17T00:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "SITE - ZONES GLENMOR + KEROUAC",
+  "start_utc": "2026-07-16T12:30:00+00:00",
+  "end_utc": "2026-07-16T23:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-16T12:30:00+00:00",
+  "end_utc": "2026-07-16T23:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "TAVARN — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-16T12:30:00+00:00",
+  "end_utc": "2026-07-16T23:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "MONEIZ CENTRAL",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-16T12:30:00+00:00",
+  "end_utc": "2026-07-16T23:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION - QUIZ",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-16T13:00:00+00:00",
+  "end_utc": "2026-07-16T14:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "PISTE DE LUGE",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-16T13:30:00+00:00",
+  "end_utc": "2026-07-16T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "SECURITÉ ROUTIÈRE (Esplanade)",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-16T13:30:00+00:00",
+  "end_utc": "2026-07-16T20:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "GRANDE ROUE",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-16T13:30:00+00:00",
+  "end_utc": "2026-07-16T19:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Piche",
+  "zone": "Kerouac",
+  "start_utc": "2026-07-16T14:30:00+00:00",
+  "end_utc": "2026-07-16T15:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "STAND PREV & REDUCTION DES RISQUES",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-16T15:00:00+00:00",
+  "end_utc": "2026-07-16T23:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION - FNE",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-16T15:00:00+00:00",
+  "end_utc": "2026-07-16T16:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Biga*Ranx",
+  "zone": "Glenmor",
+  "start_utc": "2026-07-16T15:40:00+00:00",
+  "end_utc": "2026-07-16T16:40:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Drag show",
+  "zone": "Dôme - Guinguette du Park",
+  "start_utc": "2026-07-16T16:30:00+00:00",
+  "end_utc": "2026-07-16T17:30:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "APÉRO VIP (Parvis de l'Espace Glenmor)",
+  "zone": "ESPACE VIP",
+  "start_utc": "2026-07-16T16:30:00+00:00",
+  "end_utc": "2026-07-16T18:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Iliona",
+  "zone": "Kerouac",
+  "start_utc": "2026-07-16T16:50:00+00:00",
+  "end_utc": "2026-07-16T17:40:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Pumpelop",
+  "zone": "Dôme - Guinguette du Park",
+  "start_utc": "2026-07-16T17:30:00+00:00",
+  "end_utc": "2026-07-16T20:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "STAND DÉCONSIGNE",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-16T17:30:00+00:00",
+  "end_utc": "2026-07-17T00:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Gims",
+  "zone": "Glenmor",
+  "start_utc": "2026-07-16T17:55:00+00:00",
+  "end_utc": "2026-07-16T19:05:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "ESPACE DISQUE DE PLATINE - Repas VIP",
+  "zone": "ESPACE VIP",
+  "start_utc": "2026-07-16T18:00:00+00:00",
+  "end_utc": "2026-07-16T20:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Josman",
+  "zone": "Kerouac",
+  "start_utc": "2026-07-16T19:15:00+00:00",
+  "end_utc": "2026-07-16T20:15:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "SÉCURITÉ ROUTIÈRE (Sorties Orange +  Mauve - rond point)",
+  "zone": "ZONE EXTÉRIEURE",
+  "start_utc": "2026-07-16T20:00:00+00:00",
+  "end_utc": "2026-07-17T03:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Katy Perry",
+  "zone": "Glenmor",
+  "start_utc": "2026-07-16T20:45:00+00:00",
+  "end_utc": "2026-07-16T22:15:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Upsilone",
+  "zone": "Kerouac",
+  "start_utc": "2026-07-16T22:20:00+00:00",
+  "end_utc": "2026-07-16T23:35:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "CAMPINGS BÉNÉVOLES - Chargement portable (matin)",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-17T06:00:00+00:00",
+  "end_utc": "2026-07-17T18:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "CAMPINGS BÉNÉVOLES - Petit-déjeuner",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-17T06:00:00+00:00",
+  "end_utc": "2026-07-17T10:30:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "CAMPINGS FESTIVALIERS - Petit-déjeuner — (Les bénévoles commencent 1h avant l'ouverture et finissent 30 minutes après la fermeture)",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-17T07:00:00+00:00",
+  "end_utc": "2026-07-17T10:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "NOZ KAMP - Petit-déjeuner",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-17T07:00:00+00:00",
+  "end_utc": "2026-07-17T09:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "CAMPINGS FESTIVALIERS - Moneiz",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-17T08:00:00+00:00",
+  "end_utc": "2026-07-17T20:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "VILLAGE CAMPING",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-17T08:00:00+00:00",
+  "end_utc": "2026-07-17T16:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION - MASSAGES",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-17T08:00:00+00:00",
+  "end_utc": "2026-07-17T20:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "STANDARD FESTIVAL (2545)",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-17T09:00:00+00:00",
+  "end_utc": "2026-07-17T19:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BAR JARDIN DES BÉNÉVOLES — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-17T09:00:00+00:00",
+  "end_utc": "2026-07-17T22:30:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "RESTO JARDIN DES BÉNÉVOLES — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-17T09:30:00+00:00",
+  "end_utc": "2026-07-17T22:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "CAMPINGS FESTIVALIERS - Restauration (Snack/bar)",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-17T09:30:00+00:00",
+  "end_utc": "2026-07-17T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "JEUX BRETONS",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-17T09:30:00+00:00",
+  "end_utc": "2026-07-17T18:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION - ZONE SLURP + GRAILLE + A TABLE — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-17T10:00:00+00:00",
+  "end_utc": "2026-07-17T22:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION - Burger&Co, Crêperie, Lichouserie du park, bar du park) — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-17T10:00:00+00:00",
+  "end_utc": "2026-07-18T00:00:00+00:00"
+ },
+ {
+  "category": "site_festival",
+  "name": "PARK CHÂTEAU et JARDIN",
+  "zone": "HORAIRES GÉNÉRAUX",
+  "start_utc": "2026-07-17T10:00:00+00:00",
+  "end_utc": "2026-07-18T01:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION PARK",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-17T10:00:00+00:00",
+  "end_utc": "2026-07-17T22:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "SNACK + BAR — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-17T10:00:00+00:00",
+  "end_utc": "2026-07-17T22:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION - VHSS",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-17T10:00:00+00:00",
+  "end_utc": "2026-07-17T12:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ACCUEIL PSH (WEFIT)",
+  "zone": "ZONE EXTÉRIEURE",
+  "start_utc": "2026-07-17T11:00:00+00:00",
+  "end_utc": "2026-07-17T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "POINT INFO / OBJETS TROUVÉS",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-17T11:30:00+00:00",
+  "end_utc": "2026-07-18T01:15:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "(A CONFIRMER)",
+  "zone": "Déambulation - Guinguette du Park",
+  "start_utc": "2026-07-17T11:30:00+00:00",
+  "end_utc": "2026-07-17T12:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "LANGUE BRETONNE (stand mobile / ponctuel)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-17T11:30:00+00:00",
+  "end_utc": "2026-07-17T16:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION - SENSIBILISATION PREVENTION",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-17T12:00:00+00:00",
+  "end_utc": "2026-07-17T15:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ENGIE (stand partenaire)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-17T12:00:00+00:00",
+  "end_utc": "2026-07-17T18:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "KLUB",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-17T12:00:00+00:00",
+  "end_utc": "2026-07-17T23:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "OUEST-FRANCE (stand partenaire)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-17T12:00:00+00:00",
+  "end_utc": "2026-07-17T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "MERCHANDISING ARTISTES",
+  "zone": "SITE - ZONE GRALL",
+  "start_utc": "2026-07-17T12:00:00+00:00",
+  "end_utc": "2026-07-17T23:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "OFFICE DU TOURISME",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-17T12:00:00+00:00",
+  "end_utc": "2026-07-17T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "LE TÉLÉGRAMME (stand partenaire)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-17T12:00:00+00:00",
+  "end_utc": "2026-07-17T18:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Battledrum Galactica Jour",
+  "zone": "Déambulation - Guinguette du Park",
+  "start_utc": "2026-07-17T12:00:00+00:00",
+  "end_utc": "2026-07-17T12:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "FRANCE NATURE ENVIRONNEMENT",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-17T12:00:00+00:00",
+  "end_utc": "2026-07-17T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ALPINE (stand partenaire)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-17T12:00:00+00:00",
+  "end_utc": "2026-07-17T18:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Drag show",
+  "zone": "Dôme - Guinguette du Park",
+  "start_utc": "2026-07-17T12:30:00+00:00",
+  "end_utc": "2026-07-17T13:30:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "TAVARN — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-17T12:30:00+00:00",
+  "end_utc": "2026-07-18T00:30:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "SITE - ZONES GLENMOR + KEROUAC",
+  "start_utc": "2026-07-17T12:30:00+00:00",
+  "end_utc": "2026-07-18T00:30:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "ESPACE DISQUE D'ARGENT - Bistrot de Kerampuilh + Bar à champagne + Bar à cocktails — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "ESPACE VIP",
+  "start_utc": "2026-07-17T12:30:00+00:00",
+  "end_utc": "2026-07-18T00:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "DEEZER (stand partenaire)",
+  "zone": "SITE - ZONE GRALL",
+  "start_utc": "2026-07-17T12:30:00+00:00",
+  "end_utc": "2026-07-17T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "TERRE DE BREIZH (stand partenaire)",
+  "zone": "SITE - ZONE GRALL",
+  "start_utc": "2026-07-17T12:30:00+00:00",
+  "end_utc": "2026-07-17T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "LABEL CHARRUES / LECLERC (stand partenaire)",
+  "zone": "SITE - ZONE GRALL",
+  "start_utc": "2026-07-17T12:30:00+00:00",
+  "end_utc": "2026-07-17T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "BOUTIK SITE — (fin du créneau bénévole 30 min après fermeture) fin du créneau du dimanche 00h30  inventaire à partir de 23h 30",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-17T12:30:00+00:00",
+  "end_utc": "2026-07-17T22:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "MONEIZ CENTRAL",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-17T12:30:00+00:00",
+  "end_utc": "2026-07-18T01:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "GLOBAL CHAGER (stand partenaire)",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-17T12:30:00+00:00",
+  "end_utc": "2026-07-17T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "CHANGEONS LES RÈGLES",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-17T12:30:00+00:00",
+  "end_utc": "2026-07-17T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "STAND PRÉVENTION VHSS",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-17T12:30:00+00:00",
+  "end_utc": "2026-07-18T01:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "SECURITÉ ROUTIÈRE (Esplanade)",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-17T12:30:00+00:00",
+  "end_utc": "2026-07-17T20:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-17T12:30:00+00:00",
+  "end_utc": "2026-07-18T00:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Boréal Sound System (QU4DR4NT)",
+  "zone": "Esplanade",
+  "start_utc": "2026-07-17T12:30:00+00:00",
+  "end_utc": "2026-07-17T23:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "PISTE DE LUGE",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-17T12:30:00+00:00",
+  "end_utc": "2026-07-17T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "GRANDE ROUE",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-17T12:30:00+00:00",
+  "end_utc": "2026-07-17T19:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION - dont La Mordue — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "SITE - ZONE GRALL",
+  "start_utc": "2026-07-17T12:30:00+00:00",
+  "end_utc": "2026-07-18T00:30:00+00:00"
+ },
+ {
+  "category": "site_festival",
+  "name": "SITE",
+  "zone": "HORAIRES GÉNÉRAUX",
+  "start_utc": "2026-07-17T12:30:00+00:00",
+  "end_utc": "2026-07-18T01:30:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "SITE - ZONE GWERNIG",
+  "start_utc": "2026-07-17T12:30:00+00:00",
+  "end_utc": "2026-07-18T00:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION - QUIZ",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-17T13:00:00+00:00",
+  "end_utc": "2026-07-17T14:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Luiza",
+  "zone": "Kerouac",
+  "start_utc": "2026-07-17T13:15:00+00:00",
+  "end_utc": "2026-07-17T14:15:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Karaoke Social Club",
+  "zone": "Dôme - Guinguette du Park",
+  "start_utc": "2026-07-17T14:00:00+00:00",
+  "end_utc": "2026-07-17T17:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Joy Crookes",
+  "zone": "Glenmor",
+  "start_utc": "2026-07-17T14:30:00+00:00",
+  "end_utc": "2026-07-17T15:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Ne Rangez Pas Les Jardins",
+  "zone": "Grall",
+  "start_utc": "2026-07-17T14:45:00+00:00",
+  "end_utc": "2026-07-17T15:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION - FNE",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-17T15:00:00+00:00",
+  "end_utc": "2026-07-17T16:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "STAND PREV & REDUCTION DES RISQUES",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-17T15:30:00+00:00",
+  "end_utc": "2026-07-17T23:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Cap Kozmik",
+  "zone": "Gwernig",
+  "start_utc": "2026-07-17T15:30:00+00:00",
+  "end_utc": "2026-07-17T16:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Patrick Watson",
+  "zone": "Kerouac",
+  "start_utc": "2026-07-17T15:45:00+00:00",
+  "end_utc": "2026-07-17T17:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Bonne Nuit",
+  "zone": "Grall",
+  "start_utc": "2026-07-17T16:15:00+00:00",
+  "end_utc": "2026-07-17T17:15:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "APÉRO VIP (Parvis de l'Espace Glenmor)",
+  "zone": "ESPACE VIP",
+  "start_utc": "2026-07-17T16:30:00+00:00",
+  "end_utc": "2026-07-17T18:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Battledrum Galactica Jour",
+  "zone": "Déambulation - Guinguette du Park",
+  "start_utc": "2026-07-17T17:00:00+00:00",
+  "end_utc": "2026-07-17T17:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Jean-Louis Aubert",
+  "zone": "Glenmor",
+  "start_utc": "2026-07-17T17:15:00+00:00",
+  "end_utc": "2026-07-17T18:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "STAND DÉCONSIGNE",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-17T17:30:00+00:00",
+  "end_utc": "2026-07-18T01:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Pumpelop",
+  "zone": "Dôme - Guinguette du Park",
+  "start_utc": "2026-07-17T17:30:00+00:00",
+  "end_utc": "2026-07-17T21:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Jehnny Beth",
+  "zone": "Grall",
+  "start_utc": "2026-07-17T18:00:00+00:00",
+  "end_utc": "2026-07-17T19:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "ESPACE DISQUE DE PLATINE - Repas VIP",
+  "zone": "ESPACE VIP",
+  "start_utc": "2026-07-17T18:00:00+00:00",
+  "end_utc": "2026-07-17T20:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Cocanha",
+  "zone": "Gwernig",
+  "start_utc": "2026-07-17T18:15:00+00:00",
+  "end_utc": "2026-07-17T19:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Disiz",
+  "zone": "Kerouac",
+  "start_utc": "2026-07-17T18:45:00+00:00",
+  "end_utc": "2026-07-17T19:45:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Georgio",
+  "zone": "Grall",
+  "start_utc": "2026-07-17T19:45:00+00:00",
+  "end_utc": "2026-07-17T20:45:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "SÉCURITÉ ROUTIÈRE (Sorties Orange +  Mauve - rond point)",
+  "zone": "ZONE EXTÉRIEURE",
+  "start_utc": "2026-07-17T20:00:00+00:00",
+  "end_utc": "2026-07-18T03:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Nick Cave & The Bad Seeds",
+  "zone": "Glenmor",
+  "start_utc": "2026-07-17T20:00:00+00:00",
+  "end_utc": "2026-07-17T22:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Lovana",
+  "zone": "Gwernig",
+  "start_utc": "2026-07-17T20:30:00+00:00",
+  "end_utc": "2026-07-17T21:45:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Jasmine Not Jafar",
+  "zone": "Grall",
+  "start_utc": "2026-07-17T21:30:00+00:00",
+  "end_utc": "2026-07-17T22:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Battledrum Galactica Nuit",
+  "zone": "Déambulation - Guinguette du Park",
+  "start_utc": "2026-07-17T21:30:00+00:00",
+  "end_utc": "2026-07-17T22:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Vald x Vladimir Cauchemar x Todiefor",
+  "zone": "Kerouac",
+  "start_utc": "2026-07-17T22:35:00+00:00",
+  "end_utc": "2026-07-17T23:35:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Super Parquet",
+  "zone": "Gwernig",
+  "start_utc": "2026-07-17T23:00:00+00:00",
+  "end_utc": "2026-07-18T00:15:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Jetlag Gang",
+  "zone": "Grall",
+  "start_utc": "2026-07-17T23:00:00+00:00",
+  "end_utc": "2026-07-18T01:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Mosimann",
+  "zone": "Glenmor",
+  "start_utc": "2026-07-17T23:45:00+00:00",
+  "end_utc": "2026-07-18T01:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "CAMPINGS BÉNÉVOLES - Petit-déjeuner",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-18T06:00:00+00:00",
+  "end_utc": "2026-07-18T10:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "CAMPINGS BÉNÉVOLES - Chargement portable (matin)",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-18T06:00:00+00:00",
+  "end_utc": "2026-07-18T18:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "CAMPINGS FESTIVALIERS - Petit-déjeuner — (Les bénévoles commencent 1h avant l'ouverture et finissent 30 minutes après la fermeture)",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-18T07:00:00+00:00",
+  "end_utc": "2026-07-18T10:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "NOZ KAMP - Petit-déjeuner",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-18T07:00:00+00:00",
+  "end_utc": "2026-07-18T09:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "CAMPINGS FESTIVALIERS - Moneiz",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-18T08:00:00+00:00",
+  "end_utc": "2026-07-18T20:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "VILLAGE CAMPING",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-18T08:00:00+00:00",
+  "end_utc": "2026-07-18T16:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION - MASSAGES",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-18T08:00:00+00:00",
+  "end_utc": "2026-07-18T20:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "STANDARD FESTIVAL (2545)",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-18T09:00:00+00:00",
+  "end_utc": "2026-07-18T19:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BAR JARDIN DES BÉNÉVOLES — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-18T09:00:00+00:00",
+  "end_utc": "2026-07-18T22:30:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "RESTO JARDIN DES BÉNÉVOLES — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-18T09:30:00+00:00",
+  "end_utc": "2026-07-18T22:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "JEUX BRETONS",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-18T09:30:00+00:00",
+  "end_utc": "2026-07-18T18:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "CAMPINGS FESTIVALIERS - Restauration (Snack/bar)",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-18T09:30:00+00:00",
+  "end_utc": "2026-07-18T19:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "SNACK + BAR — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-18T10:00:00+00:00",
+  "end_utc": "2026-07-18T22:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION - Burger&Co, Crêperie, Lichouserie du park, bar du park) — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-18T10:00:00+00:00",
+  "end_utc": "2026-07-19T00:00:00+00:00"
+ },
+ {
+  "category": "site_festival",
+  "name": "PARK CHÂTEAU et JARDIN",
+  "zone": "HORAIRES GÉNÉRAUX",
+  "start_utc": "2026-07-18T10:00:00+00:00",
+  "end_utc": "2026-07-19T01:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION - VHSS",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-18T10:00:00+00:00",
+  "end_utc": "2026-07-18T12:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION PARK",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-18T10:00:00+00:00",
+  "end_utc": "2026-07-18T22:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION - ZONE SLURP + GRAILLE + A TABLE — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-18T10:00:00+00:00",
+  "end_utc": "2026-07-18T22:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ACCUEIL PSH (WEFIT)",
+  "zone": "ZONE EXTÉRIEURE",
+  "start_utc": "2026-07-18T11:00:00+00:00",
+  "end_utc": "2026-07-18T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "LANGUE BRETONNE (stand mobile / ponctuel)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-18T11:30:00+00:00",
+  "end_utc": "2026-07-18T16:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "POINT INFO / OBJETS TROUVÉS",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-18T11:30:00+00:00",
+  "end_utc": "2026-07-19T01:15:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "KLUB",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-18T12:00:00+00:00",
+  "end_utc": "2026-07-18T23:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "MERCHANDISING ARTISTES",
+  "zone": "SITE - ZONE GRALL",
+  "start_utc": "2026-07-18T12:00:00+00:00",
+  "end_utc": "2026-07-18T23:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ENGIE (stand partenaire)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-18T12:00:00+00:00",
+  "end_utc": "2026-07-18T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "FRANCE NATURE ENVIRONNEMENT",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-18T12:00:00+00:00",
+  "end_utc": "2026-07-18T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION - SENSIBILISATION PREVENTION",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-18T12:00:00+00:00",
+  "end_utc": "2026-07-18T15:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ALPINE (stand partenaire)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-18T12:00:00+00:00",
+  "end_utc": "2026-07-18T18:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Battledrum Galactica Jour",
+  "zone": "Déambulation - Guinguette du Park",
+  "start_utc": "2026-07-18T12:00:00+00:00",
+  "end_utc": "2026-07-18T12:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "OFFICE DU TOURISME",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-18T12:00:00+00:00",
+  "end_utc": "2026-07-18T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "LE TÉLÉGRAMME (stand partenaire)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-18T12:00:00+00:00",
+  "end_utc": "2026-07-18T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "OUEST-FRANCE (stand partenaire)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-18T12:00:00+00:00",
+  "end_utc": "2026-07-18T18:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Boréal Sound System (QU4DR4NT)",
+  "zone": "Esplanade",
+  "start_utc": "2026-07-18T12:30:00+00:00",
+  "end_utc": "2026-07-18T23:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "SITE - ZONE GWERNIG",
+  "start_utc": "2026-07-18T12:30:00+00:00",
+  "end_utc": "2026-07-19T00:30:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION - dont La Mordue — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "SITE - ZONE GRALL",
+  "start_utc": "2026-07-18T12:30:00+00:00",
+  "end_utc": "2026-07-19T00:30:00+00:00"
+ },
+ {
+  "category": "site_festival",
+  "name": "SITE",
+  "zone": "HORAIRES GÉNÉRAUX",
+  "start_utc": "2026-07-18T12:30:00+00:00",
+  "end_utc": "2026-07-19T01:30:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "SITE - ZONES GLENMOR + KEROUAC",
+  "start_utc": "2026-07-18T12:30:00+00:00",
+  "end_utc": "2026-07-19T00:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "GRANDE ROUE",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-18T12:30:00+00:00",
+  "end_utc": "2026-07-18T19:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "TAVARN — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-18T12:30:00+00:00",
+  "end_utc": "2026-07-19T00:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "PISTE DE LUGE",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-18T12:30:00+00:00",
+  "end_utc": "2026-07-18T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "DEEZER (stand partenaire)",
+  "zone": "SITE - ZONE GRALL",
+  "start_utc": "2026-07-18T12:30:00+00:00",
+  "end_utc": "2026-07-18T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "BOUTIK SITE — (fin du créneau bénévole 30 min après fermeture) fin du créneau du dimanche 00h30  inventaire à partir de 23h 30",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-18T12:30:00+00:00",
+  "end_utc": "2026-07-18T22:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-18T12:30:00+00:00",
+  "end_utc": "2026-07-19T00:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "TERRE DE BREIZH (stand partenaire)",
+  "zone": "SITE - ZONE GRALL",
+  "start_utc": "2026-07-18T12:30:00+00:00",
+  "end_utc": "2026-07-18T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "CHANGEONS LES RÈGLES",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-18T12:30:00+00:00",
+  "end_utc": "2026-07-18T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "LABEL CHARRUES / LECLERC (stand partenaire)",
+  "zone": "SITE - ZONE GRALL",
+  "start_utc": "2026-07-18T12:30:00+00:00",
+  "end_utc": "2026-07-18T18:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "ESPACE DISQUE D'ARGENT - Bistrot de Kerampuilh + Bar à champagne + Bar à cocktails — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "ESPACE VIP",
+  "start_utc": "2026-07-18T12:30:00+00:00",
+  "end_utc": "2026-07-19T00:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "MONEIZ CENTRAL",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-18T12:30:00+00:00",
+  "end_utc": "2026-07-19T01:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "SECURITÉ ROUTIÈRE (Esplanade)",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-18T12:30:00+00:00",
+  "end_utc": "2026-07-18T20:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "GLOBAL CHAGER (stand partenaire)",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-18T12:30:00+00:00",
+  "end_utc": "2026-07-18T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "STAND PRÉVENTION VHSS",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-18T12:30:00+00:00",
+  "end_utc": "2026-07-19T01:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION - QUIZ",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-18T13:00:00+00:00",
+  "end_utc": "2026-07-18T14:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Olli & The London Radio Pop Orchestra",
+  "zone": "Kerouac",
+  "start_utc": "2026-07-18T13:45:00+00:00",
+  "end_utc": "2026-07-18T14:45:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Djazia Satour",
+  "zone": "Gwernig",
+  "start_utc": "2026-07-18T14:15:00+00:00",
+  "end_utc": "2026-07-18T15:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Drag show",
+  "zone": "Dôme - Guinguette du Park",
+  "start_utc": "2026-07-18T14:30:00+00:00",
+  "end_utc": "2026-07-18T15:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "No Pain No Pain",
+  "zone": "Grall",
+  "start_utc": "2026-07-18T14:30:00+00:00",
+  "end_utc": "2026-07-18T15:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Dub Inc",
+  "zone": "Glenmor",
+  "start_utc": "2026-07-18T15:00:00+00:00",
+  "end_utc": "2026-07-18T16:15:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION - FNE",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-18T15:00:00+00:00",
+  "end_utc": "2026-07-18T16:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "STAND PREV & REDUCTION DES RISQUES",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-18T15:30:00+00:00",
+  "end_utc": "2026-07-18T23:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Pumpelop",
+  "zone": "Dôme - Guinguette du Park",
+  "start_utc": "2026-07-18T15:30:00+00:00",
+  "end_utc": "2026-07-18T17:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Asfar Shamsi",
+  "zone": "Grall",
+  "start_utc": "2026-07-18T16:15:00+00:00",
+  "end_utc": "2026-07-18T17:15:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Houdi",
+  "zone": "Kerouac",
+  "start_utc": "2026-07-18T16:30:00+00:00",
+  "end_utc": "2026-07-18T17:30:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "APÉRO VIP (Parvis de l'Espace Glenmor)",
+  "zone": "ESPACE VIP",
+  "start_utc": "2026-07-18T16:30:00+00:00",
+  "end_utc": "2026-07-18T18:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Galant Tu Perds Ton Temps",
+  "zone": "Gwernig",
+  "start_utc": "2026-07-18T16:45:00+00:00",
+  "end_utc": "2026-07-18T17:45:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "STAND DÉCONSIGNE",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-18T17:30:00+00:00",
+  "end_utc": "2026-07-19T01:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Battledrum Galactica Jour",
+  "zone": "Déambulation - Guinguette du Park",
+  "start_utc": "2026-07-18T17:30:00+00:00",
+  "end_utc": "2026-07-18T18:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Aya Nakamura",
+  "zone": "Glenmor",
+  "start_utc": "2026-07-18T17:45:00+00:00",
+  "end_utc": "2026-07-18T19:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "ESPACE DISQUE DE PLATINE - Repas VIP",
+  "zone": "ESPACE VIP",
+  "start_utc": "2026-07-18T18:00:00+00:00",
+  "end_utc": "2026-07-18T20:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Sprints",
+  "zone": "Grall",
+  "start_utc": "2026-07-18T18:00:00+00:00",
+  "end_utc": "2026-07-18T19:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Pumpelop",
+  "zone": "Dôme - Guinguette du Park",
+  "start_utc": "2026-07-18T18:00:00+00:00",
+  "end_utc": "2026-07-18T22:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Gregailh",
+  "zone": "Gwernig",
+  "start_utc": "2026-07-18T19:00:00+00:00",
+  "end_utc": "2026-07-18T20:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Yelle",
+  "zone": "Kerouac",
+  "start_utc": "2026-07-18T19:15:00+00:00",
+  "end_utc": "2026-07-18T20:15:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Jolagreen23",
+  "zone": "Grall",
+  "start_utc": "2026-07-18T19:45:00+00:00",
+  "end_utc": "2026-07-18T20:45:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "SÉCURITÉ ROUTIÈRE (Sorties Orange +  Mauve - rond point)",
+  "zone": "ZONE EXTÉRIEURE",
+  "start_utc": "2026-07-18T20:00:00+00:00",
+  "end_utc": "2026-07-19T03:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Mika",
+  "zone": "Glenmor",
+  "start_utc": "2026-07-18T20:30:00+00:00",
+  "end_utc": "2026-07-18T22:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "FEST-NOZ / Kelt’Duo",
+  "zone": "Gwernig",
+  "start_utc": "2026-07-18T21:00:00+00:00",
+  "end_utc": "2026-07-18T21:25:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Folie’s",
+  "zone": "Grall",
+  "start_utc": "2026-07-18T21:30:00+00:00",
+  "end_utc": "2026-07-18T22:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "FEST-NOZ / Enneade",
+  "zone": "Gwernig",
+  "start_utc": "2026-07-18T21:30:00+00:00",
+  "end_utc": "2026-07-18T22:10:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Battledrum Galactica Nuit",
+  "zone": "Déambulation - Guinguette du Park",
+  "start_utc": "2026-07-18T22:00:00+00:00",
+  "end_utc": "2026-07-18T22:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Interpol",
+  "zone": "Kerouac",
+  "start_utc": "2026-07-18T22:15:00+00:00",
+  "end_utc": "2026-07-18T23:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "FEST-NOZ / Maden",
+  "zone": "Gwernig",
+  "start_utc": "2026-07-18T22:20:00+00:00",
+  "end_utc": "2026-07-18T23:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "FEST-NOZ / Zord",
+  "zone": "Gwernig",
+  "start_utc": "2026-07-18T23:15:00+00:00",
+  "end_utc": "2026-07-19T00:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Cassius",
+  "zone": "Grall",
+  "start_utc": "2026-07-18T23:15:00+00:00",
+  "end_utc": "2026-07-19T00:45:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Nico Moreno",
+  "zone": "Glenmor",
+  "start_utc": "2026-07-18T23:45:00+00:00",
+  "end_utc": "2026-07-19T01:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "CAMPINGS BÉNÉVOLES - Petit-déjeuner",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-19T06:00:00+00:00",
+  "end_utc": "2026-07-19T10:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "CAMPINGS BÉNÉVOLES - Chargement portable (matin)",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-19T06:00:00+00:00",
+  "end_utc": "2026-07-19T18:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "CAMPINGS FESTIVALIERS - Petit-déjeuner — (Les bénévoles commencent 1h avant l'ouverture et finissent 30 minutes après la fermeture)",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-19T07:00:00+00:00",
+  "end_utc": "2026-07-19T10:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "NOZ KAMP - Petit-déjeuner",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-19T07:00:00+00:00",
+  "end_utc": "2026-07-19T09:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "CAMPINGS FESTIVALIERS - Moneiz",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-19T08:00:00+00:00",
+  "end_utc": "2026-07-19T20:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION - MASSAGES",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-19T08:00:00+00:00",
+  "end_utc": "2026-07-19T20:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "VILLAGE CAMPING",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-19T08:00:00+00:00",
+  "end_utc": "2026-07-19T16:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "STANDARD FESTIVAL (2545)",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-19T09:00:00+00:00",
+  "end_utc": "2026-07-19T19:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BAR JARDIN DES BÉNÉVOLES — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-19T09:00:00+00:00",
+  "end_utc": "2026-07-19T21:30:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "APÉRO VIP (Parvis de l'Espace Glenmor)",
+  "zone": "ESPACE VIP",
+  "start_utc": "2026-07-19T09:30:00+00:00",
+  "end_utc": "2026-07-19T11:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "JEUX BRETONS",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-19T09:30:00+00:00",
+  "end_utc": "2026-07-19T18:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "CAMPINGS FESTIVALIERS - Restauration (Snack/bar)",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-19T09:30:00+00:00",
+  "end_utc": "2026-07-19T19:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "RESTO JARDIN DES BÉNÉVOLES — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-19T09:30:00+00:00",
+  "end_utc": "2026-07-19T22:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION - ZONE SLURP + GRAILLE + A TABLE — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-19T10:00:00+00:00",
+  "end_utc": "2026-07-19T22:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION - VHSS",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-19T10:00:00+00:00",
+  "end_utc": "2026-07-19T12:00:00+00:00"
+ },
+ {
+  "category": "site_festival",
+  "name": "PARK CHÂTEAU et JARDIN",
+  "zone": "HORAIRES GÉNÉRAUX",
+  "start_utc": "2026-07-19T10:00:00+00:00",
+  "end_utc": "2026-07-20T00:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "SNACK + BAR — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-19T10:00:00+00:00",
+  "end_utc": "2026-07-19T22:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION - Burger&Co, Crêperie, Lichouserie du park, bar du park) — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-19T10:00:00+00:00",
+  "end_utc": "2026-07-19T23:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION PARK",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-19T10:00:00+00:00",
+  "end_utc": "2026-07-19T22:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "ESPACE DISQUE DE PLATINE - Repas VIP",
+  "zone": "ESPACE VIP",
+  "start_utc": "2026-07-19T11:00:00+00:00",
+  "end_utc": "2026-07-19T13:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ACCUEIL PSH (WEFIT)",
+  "zone": "ZONE EXTÉRIEURE",
+  "start_utc": "2026-07-19T11:00:00+00:00",
+  "end_utc": "2026-07-19T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "LANGUE BRETONNE (stand mobile / ponctuel)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-19T11:30:00+00:00",
+  "end_utc": "2026-07-19T16:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "POINT INFO / OBJETS TROUVÉS",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-19T11:30:00+00:00",
+  "end_utc": "2026-07-20T00:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "FRANCE NATURE ENVIRONNEMENT",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-19T12:00:00+00:00",
+  "end_utc": "2026-07-19T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "MERCHANDISING ARTISTES",
+  "zone": "SITE - ZONE GRALL",
+  "start_utc": "2026-07-19T12:00:00+00:00",
+  "end_utc": "2026-07-19T23:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ALPINE (stand partenaire)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-19T12:00:00+00:00",
+  "end_utc": "2026-07-19T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "OFFICE DU TOURISME",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-19T12:00:00+00:00",
+  "end_utc": "2026-07-19T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ENGIE (stand partenaire)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-19T12:00:00+00:00",
+  "end_utc": "2026-07-19T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "LE TÉLÉGRAMME (stand partenaire)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-19T12:00:00+00:00",
+  "end_utc": "2026-07-19T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "OUEST-FRANCE (stand partenaire)",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-19T12:00:00+00:00",
+  "end_utc": "2026-07-19T18:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "KLUB",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-19T12:00:00+00:00",
+  "end_utc": "2026-07-19T23:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION - SENSIBILISATION PREVENTION",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-19T12:00:00+00:00",
+  "end_utc": "2026-07-19T15:00:00+00:00"
+ },
+ {
+  "category": "site_festival",
+  "name": "SITE",
+  "zone": "HORAIRES GÉNÉRAUX",
+  "start_utc": "2026-07-19T12:30:00+00:00",
+  "end_utc": "2026-07-20T00:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "BOUTIK SITE — (fin du créneau bénévole 30 min après fermeture) fin du créneau du dimanche 00h30  inventaire à partir de 23h 30",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-19T12:30:00+00:00",
+  "end_utc": "2026-07-19T21:30:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "ESPACE DISQUE D'ARGENT - Bistrot de Kerampuilh + Bar à champagne + Bar à cocktails — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "ESPACE VIP",
+  "start_utc": "2026-07-19T12:30:00+00:00",
+  "end_utc": "2026-07-19T23:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "MONEIZ CENTRAL",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-19T12:30:00+00:00",
+  "end_utc": "2026-07-20T00:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "TERRE DE BREIZH (stand partenaire)",
+  "zone": "SITE - ZONE GRALL",
+  "start_utc": "2026-07-19T12:30:00+00:00",
+  "end_utc": "2026-07-19T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "GLOBAL CHAGER (stand partenaire)",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-19T12:30:00+00:00",
+  "end_utc": "2026-07-19T18:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "SITE - ZONES GLENMOR + KEROUAC",
+  "start_utc": "2026-07-19T12:30:00+00:00",
+  "end_utc": "2026-07-19T23:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "GRANDE ROUE",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-19T12:30:00+00:00",
+  "end_utc": "2026-07-19T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "CHANGEONS LES RÈGLES",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-19T12:30:00+00:00",
+  "end_utc": "2026-07-19T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "DEEZER (stand partenaire)",
+  "zone": "SITE - ZONE GRALL",
+  "start_utc": "2026-07-19T12:30:00+00:00",
+  "end_utc": "2026-07-19T19:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "PISTE DE LUGE",
+  "zone": "PARK DU CHÂTEAU",
+  "start_utc": "2026-07-19T12:30:00+00:00",
+  "end_utc": "2026-07-19T17:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "STAND PRÉVENTION VHSS",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-19T12:30:00+00:00",
+  "end_utc": "2026-07-20T00:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Drag show",
+  "zone": "Dôme - Guinguette du Park",
+  "start_utc": "2026-07-19T12:30:00+00:00",
+  "end_utc": "2026-07-19T13:30:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "TAVARN — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-19T12:30:00+00:00",
+  "end_utc": "2026-07-19T23:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "SECURITÉ ROUTIÈRE (Esplanade)",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-19T12:30:00+00:00",
+  "end_utc": "2026-07-19T20:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Boréal Sound System (QU4DR4NT)",
+  "zone": "Esplanade",
+  "start_utc": "2026-07-19T12:30:00+00:00",
+  "end_utc": "2026-07-19T22:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION - dont La Mordue — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "SITE - ZONE GRALL",
+  "start_utc": "2026-07-19T12:30:00+00:00",
+  "end_utc": "2026-07-19T23:30:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-19T12:30:00+00:00",
+  "end_utc": "2026-07-19T23:30:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "BARS ET RESTAURATION — (fin du créneau bénévole 30 min après fermeture)",
+  "zone": "SITE - ZONE GWERNIG",
+  "start_utc": "2026-07-19T12:30:00+00:00",
+  "end_utc": "2026-07-19T23:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "LABEL CHARRUES / LECLERC (stand partenaire)",
+  "zone": "SITE - ZONE GRALL",
+  "start_utc": "2026-07-19T12:30:00+00:00",
+  "end_utc": "2026-07-19T18:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION - QUIZ",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-19T13:00:00+00:00",
+  "end_utc": "2026-07-19T14:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Miossec",
+  "zone": "Kerouac",
+  "start_utc": "2026-07-19T13:00:00+00:00",
+  "end_utc": "2026-07-19T14:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Goodbye Karelle",
+  "zone": "Grall",
+  "start_utc": "2026-07-19T13:25:00+00:00",
+  "end_utc": "2026-07-19T14:25:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "A VENIR",
+  "zone": "PARK (demander + infos à Lucie lundi 13 ou mardi 14/07)",
+  "start_utc": "2026-07-19T13:30:00+00:00",
+  "end_utc": "2026-07-19T14:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Pumpelop",
+  "zone": "Dôme - Guinguette du Park",
+  "start_utc": "2026-07-19T14:00:00+00:00",
+  "end_utc": "2026-07-19T16:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Plouz & Foen",
+  "zone": "Gwernig",
+  "start_utc": "2026-07-19T14:00:00+00:00",
+  "end_utc": "2026-07-19T15:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Suzane",
+  "zone": "Glenmor",
+  "start_utc": "2026-07-19T14:10:00+00:00",
+  "end_utc": "2026-07-19T15:10:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "ANIMATION - FNE",
+  "zone": "JARDIN",
+  "start_utc": "2026-07-19T15:00:00+00:00",
+  "end_utc": "2026-07-19T16:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Danyl",
+  "zone": "Grall",
+  "start_utc": "2026-07-19T15:10:00+00:00",
+  "end_utc": "2026-07-19T16:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Xavier Rudd",
+  "zone": "Kerouac",
+  "start_utc": "2026-07-19T15:20:00+00:00",
+  "end_utc": "2026-07-19T16:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "STAND PREV & REDUCTION DES RISQUES",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-19T15:30:00+00:00",
+  "end_utc": "2026-07-19T23:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "A VENIR",
+  "zone": "PARK (demander + infos à Lucie lundi 13 ou mardi 14/07)",
+  "start_utc": "2026-07-19T16:00:00+00:00",
+  "end_utc": "2026-07-19T16:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Grand Ensemble Filos",
+  "zone": "Gwernig",
+  "start_utc": "2026-07-19T16:30:00+00:00",
+  "end_utc": "2026-07-19T17:40:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Karaoke Social Club",
+  "zone": "Dôme - Guinguette du Park",
+  "start_utc": "2026-07-19T16:30:00+00:00",
+  "end_utc": "2026-07-19T19:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Feu! Chatterton",
+  "zone": "Glenmor",
+  "start_utc": "2026-07-19T16:40:00+00:00",
+  "end_utc": "2026-07-19T17:55:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Maureen",
+  "zone": "Grall",
+  "start_utc": "2026-07-19T16:45:00+00:00",
+  "end_utc": "2026-07-19T17:45:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "STAND DÉCONSIGNE",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-19T17:30:00+00:00",
+  "end_utc": "2026-07-20T00:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Vanessa Paradis",
+  "zone": "Kerouac",
+  "start_utc": "2026-07-19T18:05:00+00:00",
+  "end_utc": "2026-07-19T19:20:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "47 Ter",
+  "zone": "Grall",
+  "start_utc": "2026-07-19T18:30:00+00:00",
+  "end_utc": "2026-07-19T19:30:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Lindigo",
+  "zone": "Gwernig",
+  "start_utc": "2026-07-19T19:00:00+00:00",
+  "end_utc": "2026-07-19T20:15:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Orelsan",
+  "zone": "Glenmor",
+  "start_utc": "2026-07-19T19:30:00+00:00",
+  "end_utc": "2026-07-19T21:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Pumpelop",
+  "zone": "Dôme - Guinguette du Park",
+  "start_utc": "2026-07-19T20:00:00+00:00",
+  "end_utc": "2026-07-19T22:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "SÉCURITÉ ROUTIÈRE (Sorties Orange +  Mauve - rond point)",
+  "zone": "ZONE EXTÉRIEURE",
+  "start_utc": "2026-07-19T20:00:00+00:00",
+  "end_utc": "2026-07-20T02:00:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "TVOD",
+  "zone": "Grall",
+  "start_utc": "2026-07-19T20:15:00+00:00",
+  "end_utc": "2026-07-19T21:15:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Tomora",
+  "zone": "Kerouac",
+  "start_utc": "2026-07-19T21:10:00+00:00",
+  "end_utc": "2026-07-19T22:25:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Isam Elias",
+  "zone": "Gwernig",
+  "start_utc": "2026-07-19T21:30:00+00:00",
+  "end_utc": "2026-07-19T22:45:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "PACT (Joachim Pastor, Joris Delacroix, Teho)",
+  "zone": "Grall",
+  "start_utc": "2026-07-19T22:15:00+00:00",
+  "end_utc": "2026-07-19T23:45:00+00:00"
+ },
+ {
+  "category": "concert",
+  "name": "Rilès",
+  "zone": "Glenmor",
+  "start_utc": "2026-07-19T22:30:00+00:00",
+  "end_utc": "2026-07-20T00:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "CAMPINGS BÉNÉVOLES - Chargement portable (matin)",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-20T06:00:00+00:00",
+  "end_utc": "2026-07-20T10:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "SÉCURITÉ ROUTIÈRE (équipes mobiles à la sortie du camping festivalier - sortie camping)",
+  "zone": "ZONE EXTÉRIEURE",
+  "start_utc": "2026-07-20T07:00:00+00:00",
+  "end_utc": "2026-07-20T10:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "SÉCURITÉ ROUTIÈRE (Sorties Orange +  Mauve - rond point)",
+  "zone": "ZONE EXTÉRIEURE",
+  "start_utc": "2026-07-20T07:00:00+00:00",
+  "end_utc": "2026-07-20T10:00:00+00:00"
+ },
+ {
+  "category": "restauration",
+  "name": "NOZ KAMP - Petit-déjeuner",
+  "zone": "CAMPINGS",
+  "start_utc": "2026-07-20T07:00:00+00:00",
+  "end_utc": "2026-07-20T09:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "OBJETS TROUVÉS -BUREAUX CCI",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-20T12:00:00+00:00",
+  "end_utc": "2026-07-20T16:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "OBJETS TROUVÉS -BUREAUX CCI",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-21T08:00:00+00:00",
+  "end_utc": "2026-07-21T10:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "OBJETS TROUVÉS -BUREAUX CCI",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-21T12:00:00+00:00",
+  "end_utc": "2026-07-21T16:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "OBJETS TROUVÉS -BUREAUX CCI",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-22T08:00:00+00:00",
+  "end_utc": "2026-07-22T10:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "OBJETS TROUVÉS -BUREAUX CCI",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-22T12:00:00+00:00",
+  "end_utc": "2026-07-22T16:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "OBJETS TROUVÉS -BUREAUX CCI",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-23T08:00:00+00:00",
+  "end_utc": "2026-07-23T10:30:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "OBJETS TROUVÉS -BUREAUX CCI",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-23T12:00:00+00:00",
+  "end_utc": "2026-07-23T16:00:00+00:00"
+ },
+ {
+  "category": "as_festivalier",
+  "name": "OBJETS TROUVÉS -BUREAUX CCI",
+  "zone": "SITE - ESPLANADE",
+  "start_utc": "2026-07-24T08:00:00+00:00",
+  "end_utc": "2026-07-24T10:30:00+00:00"
+ }
+]

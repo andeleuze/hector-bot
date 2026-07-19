@@ -1,0 +1,20 @@
+[project]
+name = "hector-bot"
+version = "0.1.0"
+description = "Hector — Telegram bot Protec : localisation des structures du site + programme (concerts, restauration, stands festivaliers, horaires)."
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27",
+    "segno>=1.6",
+    "python-dotenv>=1.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["hector"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

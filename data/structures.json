@@ -1,0 +1,3098 @@
+[
+ {
+  "name": "Camping festivaliers",
+  "type": "camping_zone",
+  "lat": 48.272634,
+  "lon": -3.546631
+ },
+ {
+  "name": "IS1 (issue de secours n°1)",
+  "type": "emergency_exit",
+  "lat": 48.270261,
+  "lon": -3.555509
+ },
+ {
+  "name": "IS10 (issue de secours n°10)",
+  "type": "emergency_exit",
+  "lat": 48.269806,
+  "lon": -3.559726
+ },
+ {
+  "name": "IS11 (issue de secours n°11)",
+  "type": "emergency_exit",
+  "lat": 48.269972,
+  "lon": -3.560619
+ },
+ {
+  "name": "IS12 (issue de secours n°12) - Passante",
+  "type": "emergency_exit",
+  "lat": 48.269972,
+  "lon": -3.560741
+ },
+ {
+  "name": "IS13 (issue de secours n°13)",
+  "type": "emergency_exit",
+  "lat": 48.270263,
+  "lon": -3.561388
+ },
+ {
+  "name": "IS14 (issue de secours n°14)",
+  "type": "emergency_exit",
+  "lat": 48.271161,
+  "lon": -3.56132
+ },
+ {
+  "name": "IS15 (issue de secours n°15) - Passante",
+  "type": "emergency_exit",
+  "lat": 48.271245,
+  "lon": -3.561288
+ },
+ {
+  "name": "IS16 (issue de secours n°16)",
+  "type": "emergency_exit",
+  "lat": 48.271319,
+  "lon": -3.561257
+ },
+ {
+  "name": "IS17 (issue de secours n°17)",
+  "type": "emergency_exit",
+  "lat": 48.271555,
+  "lon": -3.560413
+ },
+ {
+  "name": "IS18 (issue de secours n°18)",
+  "type": "emergency_exit",
+  "lat": 48.271518,
+  "lon": -3.560233
+ },
+ {
+  "name": "IS19 (issue de secours n°19)",
+  "type": "emergency_exit",
+  "lat": 48.271479,
+  "lon": -3.56005
+ },
+ {
+  "name": "IS2 (issue de secours n°2) - Passante",
+  "type": "emergency_exit",
+  "lat": 48.269722,
+  "lon": -3.557524
+ },
+ {
+  "name": "IS20 (issue de secours n°20) - Passante",
+  "type": "emergency_exit",
+  "lat": 48.271445,
+  "lon": -3.559872
+ },
+ {
+  "name": "IS21 (issue de secours n°21)",
+  "type": "emergency_exit",
+  "lat": 48.271424,
+  "lon": -3.559718
+ },
+ {
+  "name": "IS22 (issue de secours n°22) - Passante",
+  "type": "emergency_exit",
+  "lat": 48.271177,
+  "lon": -3.558135
+ },
+ {
+  "name": "IS23 (issue de secours n°23)",
+  "type": "emergency_exit",
+  "lat": 48.271834,
+  "lon": -3.558374
+ },
+ {
+  "name": "IS24 (issue de secours n°24) - Passante",
+  "type": "emergency_exit",
+  "lat": 48.272252,
+  "lon": -3.557654
+ },
+ {
+  "name": "IS25 (issue de secours n°25) - Passante",
+  "type": "emergency_exit",
+  "lat": 48.271787,
+  "lon": -3.556687
+ },
+ {
+  "name": "IS26 (issue de secours n°26) - Passante",
+  "type": "emergency_exit",
+  "lat": 48.272652,
+  "lon": -3.554103
+ },
+ {
+  "name": "IS27 (issue de secours n°27) - Passante",
+  "type": "emergency_exit",
+  "lat": 48.272235,
+  "lon": -3.553739
+ },
+ {
+  "name": "IS28 (issue de secours n°28)",
+  "type": "emergency_exit",
+  "lat": 48.270631,
+  "lon": -3.553727
+ },
+ {
+  "name": "IS29 (issue de secours n°29)",
+  "type": "emergency_exit",
+  "lat": 48.270558,
+  "lon": -3.554034
+ },
+ {
+  "name": "IS3 (issue de secours n°3) - Passante",
+  "type": "emergency_exit",
+  "lat": 48.268703,
+  "lon": -3.55773
+ },
+ {
+  "name": "IS4 (issue de secours n°4)",
+  "type": "emergency_exit",
+  "lat": 48.26868,
+  "lon": -3.557846
+ },
+ {
+  "name": "IS5 (issue de secours n°5)",
+  "type": "emergency_exit",
+  "lat": 48.268596,
+  "lon": -3.558489
+ },
+ {
+  "name": "IS6 (issue de secours n°6) - Passante",
+  "type": "emergency_exit",
+  "lat": 48.268576,
+  "lon": -3.558603
+ },
+ {
+  "name": "IS7 (issue de secours n°7)",
+  "type": "emergency_exit",
+  "lat": 48.269043,
+  "lon": -3.559543
+ },
+ {
+  "name": "IS8 (issue de secours n°8) - Passante",
+  "type": "emergency_exit",
+  "lat": 48.269262,
+  "lon": -3.559054
+ },
+ {
+  "name": "IS9 (issue de secours n°9) - Passante",
+  "type": "emergency_exit",
+  "lat": 48.26975,
+  "lon": -3.559639
+ },
+ {
+  "name": "ISC10 (issue de secours camping n°10)",
+  "type": "emergency_exit",
+  "lat": 48.272213,
+  "lon": -3.542951
+ },
+ {
+  "name": "ISC11 (issue de secours camping n°11)",
+  "type": "emergency_exit",
+  "lat": 48.274337,
+  "lon": -3.544746
+ },
+ {
+  "name": "ISC4 (issue de secours camping n°4)",
+  "type": "emergency_exit",
+  "lat": 48.272234,
+  "lon": -3.550113
+ },
+ {
+  "name": "ISC5 (issue de secours camping n°5)",
+  "type": "emergency_exit",
+  "lat": 48.270563,
+  "lon": -3.549016
+ },
+ {
+  "name": "ISC7 (issue de secours camping n°7)",
+  "type": "emergency_exit",
+  "lat": 48.274068,
+  "lon": -3.549845
+ },
+ {
+  "name": "ISC8 (issue de secours camping n°8)",
+  "type": "emergency_exit",
+  "lat": 48.274878,
+  "lon": -3.548667
+ },
+ {
+  "name": "ISC9 (issue de secours camping n°9)",
+  "type": "emergency_exit",
+  "lat": 48.27503,
+  "lon": -3.546666
+ },
+ {
+  "name": "PS Camping (Poste de secours)",
+  "type": "first_aid_station",
+  "lat": 48.272174,
+  "lon": -3.55202
+ },
+ {
+  "name": "PS Camping Gémo (Poste de secours)",
+  "type": "first_aid_station",
+  "lat": 48.275582,
+  "lon": -3.547227
+ },
+ {
+  "name": "PS Camping Régie (Poste de secours)",
+  "type": "first_aid_station",
+  "lat": 48.272174,
+  "lon": -3.55202
+ },
+ {
+  "name": "PS Camping bis (Poste de secours)",
+  "type": "first_aid_station",
+  "lat": 48.275582,
+  "lon": -3.547227
+ },
+ {
+  "name": "PS Glenmor 1 (Poste de secours)",
+  "type": "first_aid_station",
+  "lat": 48.271419,
+  "lon": -3.561362
+ },
+ {
+  "name": "PS Glenmor 2 (Poste de secours)",
+  "type": "first_aid_station",
+  "lat": 48.271639,
+  "lon": -3.560323
+ },
+ {
+  "name": "PS Grall (Poste de secours)",
+  "type": "first_aid_station",
+  "lat": 48.26848,
+  "lon": -3.558731
+ },
+ {
+  "name": "PS Kerouac (Poste de secours)",
+  "type": "first_aid_station",
+  "lat": 48.269797,
+  "lon": -3.560708
+ },
+ {
+  "name": "PS Sortie (Poste de secours)",
+  "type": "first_aid_station",
+  "lat": 48.270133,
+  "lon": -3.556786
+ },
+ {
+  "name": "PSMED (Poste de secours médicalisé)",
+  "type": "first_aid_station",
+  "lat": 48.268344,
+  "lon": -3.5574
+ },
+ {
+  "name": "Américain (SC3)",
+  "type": "food_beverage",
+  "lat": 48.268952,
+  "lon": -3.559511
+ },
+ {
+  "name": "Bar 1 (SC3)",
+  "type": "food_beverage",
+  "lat": 48.268783,
+  "lon": -3.559214
+ },
+ {
+  "name": "Bar 2 (SC2)",
+  "type": "food_beverage",
+  "lat": 48.26984,
+  "lon": -3.558945
+ },
+ {
+  "name": "Bar 3 (SC2)",
+  "type": "food_beverage",
+  "lat": 48.270028,
+  "lon": -3.561015
+ },
+ {
+  "name": "Bar 4 (SC1)",
+  "type": "food_beverage",
+  "lat": 48.270713,
+  "lon": -3.561609
+ },
+ {
+  "name": "Bar 5 (SC1)",
+  "type": "food_beverage",
+  "lat": 48.270897,
+  "lon": -3.56151
+ },
+ {
+  "name": "Bar 6 / 7 (SC1)",
+  "type": "food_beverage",
+  "lat": 48.270936,
+  "lon": -3.558656
+ },
+ {
+  "name": "Bar 8",
+  "type": "food_beverage",
+  "lat": 48.270421,
+  "lon": -3.559474
+ },
+ {
+  "name": "Bar Bénévoles (Jardin)",
+  "type": "food_beverage",
+  "lat": 48.271076,
+  "lon": -3.55437
+ },
+ {
+  "name": "Bar La Mordue (SC3)",
+  "type": "food_beverage",
+  "lat": 48.269518,
+  "lon": -3.558371
+ },
+ {
+  "name": "Bar Toull Koktel (Esplanade)",
+  "type": "food_beverage",
+  "lat": 48.271277,
+  "lon": -3.556739
+ },
+ {
+  "name": "Bar bières bretonnes (SC3)",
+  "type": "food_beverage",
+  "lat": 48.268884,
+  "lon": -3.557628
+ },
+ {
+  "name": "Bar du Klub (Jardin)",
+  "type": "food_beverage",
+  "lat": 48.271233,
+  "lon": -3.554889
+ },
+ {
+  "name": "Bar à champagne (SC3)",
+  "type": "food_beverage",
+  "lat": 48.269551,
+  "lon": -3.557602
+ },
+ {
+  "name": "Bar à champagne (SC4)",
+  "type": "food_beverage",
+  "lat": 48.271429,
+  "lon": -3.557347
+ },
+ {
+  "name": "Bar à champagne (VIP)",
+  "type": "food_beverage",
+  "lat": 48.272005,
+  "lon": -3.559203
+ },
+ {
+  "name": "Bar à cidre (SC3)",
+  "type": "food_beverage",
+  "lat": 48.269106,
+  "lon": -3.557622
+ },
+ {
+  "name": "Bar à cidre (SC4)",
+  "type": "food_beverage",
+  "lat": 48.271337,
+  "lon": -3.558194
+ },
+ {
+  "name": "Bar à cocktails (VIP)",
+  "type": "food_beverage",
+  "lat": 48.271977,
+  "lon": -3.558774
+ },
+ {
+  "name": "Bar à planches (VIP)",
+  "type": "food_beverage",
+  "lat": 48.272017,
+  "lon": -3.558982
+ },
+ {
+  "name": "Bar à vin (SC3)",
+  "type": "food_beverage",
+  "lat": 48.269468,
+  "lon": -3.557608
+ },
+ {
+  "name": "Bar à vin (SC4)",
+  "type": "food_beverage",
+  "lat": 48.271455,
+  "lon": -3.55729
+ },
+ {
+  "name": "Bistrot de Kerampuilh",
+  "type": "food_beverage",
+  "lat": 48.271587,
+  "lon": -3.558786
+ },
+ {
+  "name": "Burger (SC1)",
+  "type": "food_beverage",
+  "lat": 48.270526,
+  "lon": -3.561696
+ },
+ {
+  "name": "Burger VIP",
+  "type": "food_beverage",
+  "lat": 48.271749,
+  "lon": -3.558704
+ },
+ {
+  "name": "Café (SC4)",
+  "type": "food_beverage",
+  "lat": 48.27165,
+  "lon": -3.556899
+ },
+ {
+  "name": "Crêperie (SC3) / Crêperie Grall",
+  "type": "food_beverage",
+  "lat": 48.268992,
+  "lon": -3.557618
+ },
+ {
+  "name": "Crêperie (SC4) / Crêperie Gwernig",
+  "type": "food_beverage",
+  "lat": 48.271599,
+  "lon": -3.55817
+ },
+ {
+  "name": "Crêperie VIP",
+  "type": "food_beverage",
+  "lat": 48.272009,
+  "lon": -3.559069
+ },
+ {
+  "name": "Crêperie centrale",
+  "type": "food_beverage",
+  "lat": 48.270483,
+  "lon": -3.558503
+ },
+ {
+  "name": "Cuisine du monde (SC3)",
+  "type": "food_beverage",
+  "lat": 48.26921,
+  "lon": -3.55761
+ },
+ {
+  "name": "Cuisine du monde (SC4)",
+  "type": "food_beverage",
+  "lat": 48.27151,
+  "lon": -3.558157
+ },
+ {
+  "name": "Gaufres and co (SC2)",
+  "type": "food_beverage",
+  "lat": 48.269927,
+  "lon": -3.558662
+ },
+ {
+  "name": "Glaces (SC2)",
+  "type": "food_beverage",
+  "lat": 48.269902,
+  "lon": -3.558754
+ },
+ {
+  "name": "Glaces Gâteaux et Fruits (SC4)",
+  "type": "food_beverage",
+  "lat": 48.271676,
+  "lon": -3.556834
+ },
+ {
+  "name": "Glaces italiennes (Esplanade)",
+  "type": "food_beverage",
+  "lat": 48.271218,
+  "lon": -3.55686
+ },
+ {
+  "name": "Kebab scène 1 (SC1)",
+  "type": "food_beverage",
+  "lat": 48.270958,
+  "lon": -3.558455
+ },
+ {
+  "name": "Kebab scène 2 (SC2)",
+  "type": "food_beverage",
+  "lat": 48.269964,
+  "lon": -3.558512
+ },
+ {
+  "name": "Kebab scène 3 (SC3)",
+  "type": "food_beverage",
+  "lat": 48.268594,
+  "lon": -3.558873
+ },
+ {
+  "name": "La Lichouserie - Resto bénévoles (Jardin)",
+  "type": "food_beverage",
+  "lat": 48.271165,
+  "lon": -3.554555
+ },
+ {
+  "name": "Le comptoir de la volaille (Esplanade)",
+  "type": "food_beverage",
+  "lat": 48.271126,
+  "lon": -3.55704
+ },
+ {
+  "name": "Nuggets / Potatoes burgers (SC3)",
+  "type": "food_beverage",
+  "lat": 48.26889,
+  "lon": -3.559403
+ },
+ {
+  "name": "Paëlla (SC4)",
+  "type": "food_beverage",
+  "lat": 48.271483,
+  "lon": -3.557206
+ },
+ {
+  "name": "Petits-déjeuners camping bénévoles",
+  "type": "food_beverage",
+  "lat": 48.264531,
+  "lon": -3.558835
+ },
+ {
+  "name": "Petits-déjeuners camping festivalier",
+  "type": "food_beverage",
+  "lat": 48.271539,
+  "lon": -3.550534
+ },
+ {
+  "name": "Pizza (SC2)",
+  "type": "food_beverage",
+  "lat": 48.270116,
+  "lon": -3.561173
+ },
+ {
+  "name": "Pizza / Panini (SC3)",
+  "type": "food_beverage",
+  "lat": 48.268671,
+  "lon": -3.559012
+ },
+ {
+  "name": "Poulet (SC4)",
+  "type": "food_beverage",
+  "lat": 48.271576,
+  "lon": -3.557025
+ },
+ {
+  "name": "Saladerie (SC4)",
+  "type": "food_beverage",
+  "lat": 48.271616,
+  "lon": -3.556952
+ },
+ {
+  "name": "Sandwich 1 (SC2)",
+  "type": "food_beverage",
+  "lat": 48.270018,
+  "lon": -3.558319
+ },
+ {
+  "name": "Sandwich 2 (SC2)",
+  "type": "food_beverage",
+  "lat": 48.270182,
+  "lon": -3.5613
+ },
+ {
+  "name": "Sandwich 3 (SC1)",
+  "type": "food_beverage",
+  "lat": 48.271027,
+  "lon": -3.558835
+ },
+ {
+  "name": "Saucisse purée (SC4)",
+  "type": "food_beverage",
+  "lat": 48.271533,
+  "lon": -3.557121
+ },
+ {
+  "name": "Snack VIP",
+  "type": "food_beverage",
+  "lat": 48.271859,
+  "lon": -3.558654
+ },
+ {
+  "name": "Snack du Klub (Jardin)",
+  "type": "food_beverage",
+  "lat": 48.271235,
+  "lon": -3.554781
+ },
+ {
+  "name": "Snack/bar Camping Festivaliers",
+  "type": "food_beverage",
+  "lat": 48.271557,
+  "lon": -3.550692
+ },
+ {
+  "name": "Tacos VIP",
+  "type": "food_beverage",
+  "lat": 48.271817,
+  "lon": -3.558681
+ },
+ {
+  "name": "Tartiflette (SC3)",
+  "type": "food_beverage",
+  "lat": 48.269371,
+  "lon": -3.557611
+ },
+ {
+  "name": "Veggie (SC4)",
+  "type": "food_beverage",
+  "lat": 48.272043,
+  "lon": -3.556915
+ },
+ {
+  "name": "Accueil VIP / Accueil invités",
+  "type": "gate",
+  "lat": 48.273057,
+  "lon": -3.561955
+ },
+ {
+  "name": "Accès Jardin des bénévoles",
+  "type": "gate",
+  "lat": 48.270724,
+  "lon": -3.554297
+ },
+ {
+  "name": "Accès bénévoles / PSH",
+  "type": "gate",
+  "lat": 48.271044,
+  "lon": -3.55531
+ },
+ {
+  "name": "Accès site bénévoles + PSH",
+  "type": "gate",
+  "lat": 48.270437,
+  "lon": -3.555027
+ },
+ {
+  "name": "Entrée Klub",
+  "type": "gate",
+  "lat": 48.271278,
+  "lon": -3.554646
+ },
+ {
+  "name": "Entrée VIP",
+  "type": "gate",
+  "lat": 48.272,
+  "lon": -3.5598
+ },
+ {
+  "name": "Entrée VIP + PSH",
+  "type": "gate",
+  "lat": 48.271226,
+  "lon": -3.558119
+ },
+ {
+  "name": "Entrée camping",
+  "type": "gate",
+  "lat": 48.2748,
+  "lon": -3.551
+ },
+ {
+  "name": "Entrée principale",
+  "type": "gate",
+  "lat": 48.2681,
+  "lon": -3.5579
+ },
+ {
+  "name": "Entrées camping",
+  "type": "gate",
+  "lat": 48.276055,
+  "lon": -3.547428
+ },
+ {
+  "name": "Entrées mauves (Rond-point des musiciennes)",
+  "type": "gate",
+  "lat": 48.274384,
+  "lon": -3.558932
+ },
+ {
+  "name": "Entrées orange (Boviduc)",
+  "type": "gate",
+  "lat": 48.266012,
+  "lon": -3.556155
+ },
+ {
+  "name": "Entrées orange Jardin",
+  "type": "gate",
+  "lat": 48.270603,
+  "lon": -3.553891
+ },
+ {
+  "name": "Pillier de pierre",
+  "type": "gate",
+  "lat": 48.271568,
+  "lon": -3.555558
+ },
+ {
+  "name": "Porte 31",
+  "type": "gate",
+  "lat": 48.270877,
+  "lon": -3.554839
+ },
+ {
+  "name": "Porte 32",
+  "type": "gate",
+  "lat": 48.271463,
+  "lon": -3.55475
+ },
+ {
+  "name": "SSV Alpha",
+  "type": "mobile_first_aid",
+  "lat": 48.26864,
+  "lon": -3.55677
+ },
+ {
+  "name": "SSV Bravo",
+  "type": "mobile_first_aid",
+  "lat": 48.26876,
+  "lon": -3.55725
+ },
+ {
+  "name": "VLM",
+  "type": "mobile_first_aid",
+  "lat": 48.26876,
+  "lon": -3.55709
+ },
+ {
+  "name": "VPSP Alpha",
+  "type": "mobile_first_aid",
+  "lat": 48.2684,
+  "lon": -3.55725
+ },
+ {
+  "name": "VPSP Bravo",
+  "type": "mobile_first_aid",
+  "lat": 48.26852,
+  "lon": -3.55677
+ },
+ {
+  "name": "VPSP Charlie",
+  "type": "mobile_first_aid",
+  "lat": 48.26864,
+  "lon": -3.55725
+ },
+ {
+  "name": "VPSP Delta",
+  "type": "mobile_first_aid",
+  "lat": 48.2684,
+  "lon": -3.55709
+ },
+ {
+  "name": "VPSP Echo",
+  "type": "mobile_first_aid",
+  "lat": 48.2684,
+  "lon": -3.55693
+ },
+ {
+  "name": "VPSP Foxtrot",
+  "type": "mobile_first_aid",
+  "lat": 48.2684,
+  "lon": -3.55677
+ },
+ {
+  "name": "VPSP Golf",
+  "type": "mobile_first_aid",
+  "lat": 48.26852,
+  "lon": -3.55725
+ },
+ {
+  "name": "VPSP Hotel",
+  "type": "mobile_first_aid",
+  "lat": 48.26852,
+  "lon": -3.55709
+ },
+ {
+  "name": "VPSP India",
+  "type": "mobile_first_aid",
+  "lat": 48.26852,
+  "lon": -3.55693
+ },
+ {
+  "name": "VPSP Juliet",
+  "type": "mobile_first_aid",
+  "lat": 48.26864,
+  "lon": -3.55709
+ },
+ {
+  "name": "VPSP Kilo",
+  "type": "mobile_first_aid",
+  "lat": 48.26864,
+  "lon": -3.55693
+ },
+ {
+  "name": "VTP 1",
+  "type": "mobile_first_aid",
+  "lat": 48.26876,
+  "lon": -3.55693
+ },
+ {
+  "name": "VTP 2",
+  "type": "mobile_first_aid",
+  "lat": 48.26876,
+  "lon": -3.55677
+ },
+ {
+  "name": "Arrêt Navette parking mauve D",
+  "type": "parking_zone",
+  "lat": 48.278202,
+  "lon": -3.562253
+ },
+ {
+  "name": "Arrêt navette parking mauve D",
+  "type": "parking_zone",
+  "lat": 48.287662,
+  "lon": -3.558465
+ },
+ {
+  "name": "Arrêt-minute (campeurs)",
+  "type": "parking_zone",
+  "lat": 48.275771,
+  "lon": -3.539395
+ },
+ {
+  "name": "Carrefour de Lannouennec",
+  "type": "parking_zone",
+  "lat": 48.271104,
+  "lon": -3.580733
+ },
+ {
+  "name": "Giratoire Kerenor / rond-point des drapeaux",
+  "type": "parking_zone",
+  "lat": 48.271404,
+  "lon": -3.585116
+ },
+ {
+  "name": "Parking Le Goff (SECOURS)",
+  "type": "parking_zone",
+  "lat": 48.275306,
+  "lon": -3.543213
+ },
+ {
+  "name": "Parking Le Goff (de secours)",
+  "type": "parking_zone",
+  "lat": 48.275389,
+  "lon": -3.543059
+ },
+ {
+  "name": "Parking Orange Camping-Cars",
+  "type": "parking_zone",
+  "lat": 48.263713,
+  "lon": -3.565042
+ },
+ {
+  "name": "Parking Orange Camping-cars",
+  "type": "parking_zone",
+  "lat": 48.263863,
+  "lon": -3.565465
+ },
+ {
+  "name": "Parking VIP 1 (jaune)",
+  "type": "parking_zone",
+  "lat": 48.2735,
+  "lon": -3.564012
+ },
+ {
+  "name": "Parking VIP 1 (jaune)",
+  "type": "parking_zone",
+  "lat": 48.274011,
+  "lon": -3.565375
+ },
+ {
+  "name": "Parking VIP 2 (jaune)",
+  "type": "parking_zone",
+  "lat": 48.272754,
+  "lon": -3.56487
+ },
+ {
+  "name": "Parking VIP 3 (jaune)",
+  "type": "parking_zone",
+  "lat": 48.273482,
+  "lon": -3.571222
+ },
+ {
+  "name": "Parking VIP Jaune 1",
+  "type": "parking_zone",
+  "lat": 48.273646,
+  "lon": -3.564913
+ },
+ {
+  "name": "Parking VIP Jaune 2",
+  "type": "parking_zone",
+  "lat": 48.272777,
+  "lon": -3.564039
+ },
+ {
+  "name": "Parking VIP Jaune 3",
+  "type": "parking_zone",
+  "lat": 48.27368,
+  "lon": -3.571377
+ },
+ {
+  "name": "Parking VIP Jaune de secours",
+  "type": "parking_zone",
+  "lat": 48.274935,
+  "lon": -3.565642
+ },
+ {
+  "name": "Parking VIP de secours (jaune)",
+  "type": "parking_zone",
+  "lat": 48.27486,
+  "lon": -3.565621
+ },
+ {
+  "name": "Parking invités 2 (bleu)",
+  "type": "parking_zone",
+  "lat": 48.267198,
+  "lon": -3.566952
+ },
+ {
+  "name": "Parking invités 2 (bleu)",
+  "type": "parking_zone",
+  "lat": 48.270544,
+  "lon": -3.570879
+ },
+ {
+  "name": "Parking invités 3 (bleu)",
+  "type": "parking_zone",
+  "lat": 48.271029,
+  "lon": -3.570943
+ },
+ {
+  "name": "Parking mauve A1",
+  "type": "parking_zone",
+  "lat": 48.279816,
+  "lon": -3.533156
+ },
+ {
+  "name": "Parking mauve A2",
+  "type": "parking_zone",
+  "lat": 48.271454,
+  "lon": -3.531096
+ },
+ {
+  "name": "Parking mauve A3",
+  "type": "parking_zone",
+  "lat": 48.272982,
+  "lon": -3.527169
+ },
+ {
+  "name": "Parking mauve B",
+  "type": "parking_zone",
+  "lat": 48.284835,
+  "lon": -3.544571
+ },
+ {
+  "name": "Parking mauve C1",
+  "type": "parking_zone",
+  "lat": 48.281822,
+  "lon": -3.549625
+ },
+ {
+  "name": "Parking mauve C2",
+  "type": "parking_zone",
+  "lat": 48.282565,
+  "lon": -3.547372
+ },
+ {
+  "name": "Parking mauve D",
+  "type": "parking_zone",
+  "lat": 48.289097,
+  "lon": -3.556405
+ },
+ {
+  "name": "Parking mauve Le Goff",
+  "type": "parking_zone",
+  "lat": 48.275306,
+  "lon": -3.543213
+ },
+ {
+  "name": "Parking mauve camping-cars 1",
+  "type": "parking_zone",
+  "lat": 48.290924,
+  "lon": -3.555257
+ },
+ {
+  "name": "Parking orange E",
+  "type": "parking_zone",
+  "lat": 48.261113,
+  "lon": -3.565965
+ },
+ {
+  "name": "Parking orange F",
+  "type": "parking_zone",
+  "lat": 48.260813,
+  "lon": -3.567746
+ },
+ {
+  "name": "Parking orange G",
+  "type": "parking_zone",
+  "lat": 48.260899,
+  "lon": -3.569376
+ },
+ {
+  "name": "Parking orange H",
+  "type": "parking_zone",
+  "lat": 48.26097,
+  "lon": -3.571222
+ },
+ {
+  "name": "Parking orange I",
+  "type": "parking_zone",
+  "lat": 48.26137,
+  "lon": -3.564291
+ },
+ {
+  "name": "Parking orange J",
+  "type": "parking_zone",
+  "lat": 48.25817,
+  "lon": -3.562596
+ },
+ {
+  "name": "Parking orange de réserve",
+  "type": "parking_zone",
+  "lat": 48.265085,
+  "lon": -3.56564
+ },
+ {
+  "name": "Parking orange de réserve",
+  "type": "parking_zone",
+  "lat": 48.26552,
+  "lon": -3.565986
+ },
+ {
+  "name": "Parkings Mauves",
+  "type": "parking_zone",
+  "lat": 48.287484,
+  "lon": -3.552726
+ },
+ {
+  "name": "Parkings Mauves",
+  "type": "parking_zone",
+  "lat": 48.279787,
+  "lon": -3.533596
+ },
+ {
+  "name": "Parkings Mauves",
+  "type": "parking_zone",
+  "lat": 48.271371,
+  "lon": -3.531506
+ },
+ {
+  "name": "Parkings Mauves",
+  "type": "parking_zone",
+  "lat": 48.273501,
+  "lon": -3.526811
+ },
+ {
+  "name": "Parkings Orange",
+  "type": "parking_zone",
+  "lat": 48.260296,
+  "lon": -3.566777
+ },
+ {
+  "name": "Parkings bleus (invités)",
+  "type": "parking_zone",
+  "lat": 48.269317,
+  "lon": -3.568266
+ },
+ {
+  "name": "Parkings bleus 2 (invités)",
+  "type": "parking_zone",
+  "lat": 48.270977,
+  "lon": -3.571665
+ },
+ {
+  "name": "Rond-Point Kroasshent tro ar stangler",
+  "type": "parking_zone",
+  "lat": 48.292787,
+  "lon": -3.555536
+ },
+ {
+  "name": "Rond-Point Ty-Névez",
+  "type": "parking_zone",
+  "lat": 48.282864,
+  "lon": -3.548949
+ },
+ {
+  "name": "Rond-Point de Kerborgne",
+  "type": "parking_zone",
+  "lat": 48.278723,
+  "lon": -3.535302
+ },
+ {
+  "name": "Rond-Point de Kergonan",
+  "type": "parking_zone",
+  "lat": 48.275075,
+  "lon": -3.539186
+ },
+ {
+  "name": "Rond-Point de Kergorvo",
+  "type": "parking_zone",
+  "lat": 48.270654,
+  "lon": -3.536868
+ },
+ {
+  "name": "Rond-Point de Kerven",
+  "type": "parking_zone",
+  "lat": 48.278338,
+  "lon": -3.553154
+ },
+ {
+  "name": "Rond-Point de Kervoasdoué",
+  "type": "parking_zone",
+  "lat": 48.285006,
+  "lon": -3.542511
+ },
+ {
+  "name": "Rond-Point de la Villeneuve",
+  "type": "parking_zone",
+  "lat": 48.273811,
+  "lon": -3.535624
+ },
+ {
+  "name": "Rond-Point du Poher",
+  "type": "parking_zone",
+  "lat": 48.277895,
+  "lon": -3.552532
+ },
+ {
+  "name": "Rond-point de Kennedy",
+  "type": "parking_zone",
+  "lat": 48.277167,
+  "lon": -3.559404
+ },
+ {
+  "name": "Rond-point de l'Exode / des Impôts",
+  "type": "parking_zone",
+  "lat": 48.272668,
+  "lon": -3.566984
+ },
+ {
+  "name": "Rond-point de la Gare",
+  "type": "parking_zone",
+  "lat": 48.277054,
+  "lon": -3.563958
+ },
+ {
+  "name": "Rond-point de la Madeleine",
+  "type": "parking_zone",
+  "lat": 48.27104,
+  "lon": -3.57583
+ },
+ {
+  "name": "Rond-point de la Métairie Neuve",
+  "type": "parking_zone",
+  "lat": 48.271729,
+  "lon": -3.571216
+ },
+ {
+  "name": "Rond-point des Musiciennes",
+  "type": "parking_zone",
+  "lat": 48.275039,
+  "lon": -3.558492
+ },
+ {
+  "name": "Échangeur de Kerdivoal",
+  "type": "parking_zone",
+  "lat": 48.25557,
+  "lon": -3.611541
+ },
+ {
+  "name": "Échangeur de Kergorvo",
+  "type": "parking_zone",
+  "lat": 48.268855,
+  "lon": -3.536332
+ },
+ {
+  "name": "Accueil / Merchandising",
+  "type": "point_of_interest",
+  "lat": 48.27054,
+  "lon": -3.555445
+ },
+ {
+  "name": "Accueil Klub",
+  "type": "point_of_interest",
+  "lat": 48.270852,
+  "lon": -3.554917
+ },
+ {
+  "name": "Accueil PSH (Wefit)",
+  "type": "point_of_interest",
+  "lat": 48.272104,
+  "lon": -3.568566
+ },
+ {
+  "name": "Accueil PSH Terrasses",
+  "type": "point_of_interest",
+  "lat": 48.271,
+  "lon": -3.559597
+ },
+ {
+  "name": "Accueil Village Entreprises",
+  "type": "point_of_interest",
+  "lat": 48.272097,
+  "lon": -3.559629
+ },
+ {
+  "name": "Accueil artistes",
+  "type": "point_of_interest",
+  "lat": 48.27048,
+  "lon": -3.562422
+ },
+ {
+  "name": "Accueil artistes scène 1 (Glenmor)",
+  "type": "point_of_interest",
+  "lat": 48.271926,
+  "lon": -3.561217
+ },
+ {
+  "name": "Accueil artistes scène 2 (Kerouac)",
+  "type": "point_of_interest",
+  "lat": 48.26952,
+  "lon": -3.560422
+ },
+ {
+  "name": "Accueil artistes scène 3 (Grall)",
+  "type": "point_of_interest",
+  "lat": 48.268171,
+  "lon": -3.55795
+ },
+ {
+  "name": "Accueil artistes scène 4 (Gwernig)",
+  "type": "point_of_interest",
+  "lat": 48.272308,
+  "lon": -3.557909
+ },
+ {
+  "name": "Accueil camping",
+  "type": "point_of_interest",
+  "lat": 48.271915,
+  "lon": -3.551859
+ },
+ {
+  "name": "Accueil camping bénévoles",
+  "type": "point_of_interest",
+  "lat": 48.266066,
+  "lon": -3.556765
+ },
+ {
+  "name": "Action",
+  "type": "point_of_interest",
+  "lat": 48.27757,
+  "lon": -3.554651
+ },
+ {
+  "name": "Alpine / Stand partenaire (Park)",
+  "type": "point_of_interest",
+  "lat": 48.272142,
+  "lon": -3.555829
+ },
+ {
+  "name": "Ancien centre des impôts",
+  "type": "point_of_interest",
+  "lat": 48.27237,
+  "lon": -3.56627
+ },
+ {
+  "name": "Apéro VIP (VIP)",
+  "type": "point_of_interest",
+  "lat": 48.2731,
+  "lon": -3.560928
+ },
+ {
+  "name": "Assistance Gémo (Weezevent / équipes entrées)",
+  "type": "point_of_interest",
+  "lat": 48.275724,
+  "lon": -3.547192
+ },
+ {
+  "name": "Assistance entrée mauve",
+  "type": "point_of_interest",
+  "lat": 48.274629,
+  "lon": -3.558898
+ },
+ {
+  "name": "Assistance orange",
+  "type": "point_of_interest",
+  "lat": 48.266145,
+  "lon": -3.556353
+ },
+ {
+  "name": "Bande des 900 mètres",
+  "type": "point_of_interest",
+  "lat": 48.26307,
+  "lon": -3.559999
+ },
+ {
+  "name": "Bar Presse",
+  "type": "point_of_interest",
+  "lat": 48.27184,
+  "lon": -3.559852
+ },
+ {
+  "name": "Bar artistes scène 2 (Kerouac)",
+  "type": "point_of_interest",
+  "lat": 48.26954,
+  "lon": -3.560288
+ },
+ {
+  "name": "Bar artistes scène 3 (Grall)",
+  "type": "point_of_interest",
+  "lat": 48.268039,
+  "lon": -3.557824
+ },
+ {
+  "name": "Bar artistes scène 4 (Gwernig)",
+  "type": "point_of_interest",
+  "lat": 48.27245,
+  "lon": -3.557795
+ },
+ {
+  "name": "Bar à Eau (zone de vie camping festivaliers)",
+  "type": "point_of_interest",
+  "lat": 48.271454,
+  "lon": -3.550024
+ },
+ {
+  "name": "Billetterie",
+  "type": "point_of_interest",
+  "lat": 48.273002,
+  "lon": -3.561874
+ },
+ {
+  "name": "Biocop",
+  "type": "point_of_interest",
+  "lat": 48.277899,
+  "lon": -3.553589
+ },
+ {
+  "name": "Blanchisserie",
+  "type": "point_of_interest",
+  "lat": 48.271273,
+  "lon": -3.550601
+ },
+ {
+  "name": "Boulangerie Ty Gourmand",
+  "type": "point_of_interest",
+  "lat": 48.274562,
+  "lon": -3.558583
+ },
+ {
+  "name": "Boutik Artistes (SC3)",
+  "type": "point_of_interest",
+  "lat": 48.269719,
+  "lon": -3.558228
+ },
+ {
+  "name": "Boutik Centrale",
+  "type": "point_of_interest",
+  "lat": 48.270521,
+  "lon": -3.555509
+ },
+ {
+  "name": "Bureau Accueil bénévoles",
+  "type": "point_of_interest",
+  "lat": 48.270629,
+  "lon": -3.554845
+ },
+ {
+  "name": "Bureau Accueil festivaliers",
+  "type": "point_of_interest",
+  "lat": 48.270744,
+  "lon": -3.557416
+ },
+ {
+  "name": "Bureau Déco VC",
+  "type": "point_of_interest",
+  "lat": 48.273006,
+  "lon": -3.553147
+ },
+ {
+  "name": "Bureau Kro",
+  "type": "point_of_interest",
+  "lat": 48.26972,
+  "lon": -3.558569
+ },
+ {
+  "name": "Bureau Objets trouvés",
+  "type": "point_of_interest",
+  "lat": 48.270798,
+  "lon": -3.55743
+ },
+ {
+  "name": "Bureau PSH Glenmor",
+  "type": "point_of_interest",
+  "lat": 48.270995,
+  "lon": -3.561543
+ },
+ {
+  "name": "Bureau Panthère",
+  "type": "point_of_interest",
+  "lat": 48.273102,
+  "lon": -3.553106
+ },
+ {
+  "name": "Bureau bar 1 (SC3)",
+  "type": "point_of_interest",
+  "lat": 48.268615,
+  "lon": -3.559161
+ },
+ {
+  "name": "Bureau bar 2 (SC2)",
+  "type": "point_of_interest",
+  "lat": 48.269815,
+  "lon": -3.558564
+ },
+ {
+  "name": "Bureau bar 3 (SC2)",
+  "type": "point_of_interest",
+  "lat": 48.270005,
+  "lon": -3.561169
+ },
+ {
+  "name": "Bureau bar 4/5 (SC1)",
+  "type": "point_of_interest",
+  "lat": 48.270814,
+  "lon": -3.561725
+ },
+ {
+  "name": "Bureau bar 6/7 (SC1)",
+  "type": "point_of_interest",
+  "lat": 48.271094,
+  "lon": -3.558709
+ },
+ {
+  "name": "Bureau bar Gwernig (SC4)",
+  "type": "point_of_interest",
+  "lat": 48.272119,
+  "lon": -3.556983
+ },
+ {
+  "name": "Bureau bistrot de Kerampuilh",
+  "type": "point_of_interest",
+  "lat": 48.271585,
+  "lon": -3.55855
+ },
+ {
+  "name": "Bureau bénévoles",
+  "type": "point_of_interest",
+  "lat": 48.270687,
+  "lon": -3.554862
+ },
+ {
+  "name": "Bureau pose bracelets orange",
+  "type": "point_of_interest",
+  "lat": 48.266197,
+  "lon": -3.556361
+ },
+ {
+  "name": "Bureau régie camping bénévoles",
+  "type": "point_of_interest",
+  "lat": 48.264595,
+  "lon": -3.55866
+ },
+ {
+  "name": "Bureau régie déco",
+  "type": "point_of_interest",
+  "lat": 48.273062,
+  "lon": -3.553166
+ },
+ {
+  "name": "Bureau régie resto Grall",
+  "type": "point_of_interest",
+  "lat": 48.268832,
+  "lon": -3.559534
+ },
+ {
+  "name": "Bureau régie resto Gwernig",
+  "type": "point_of_interest",
+  "lat": 48.271367,
+  "lon": -3.558424
+ },
+ {
+  "name": "Bureau sureté IS 28 & 29",
+  "type": "point_of_interest",
+  "lat": 48.270595,
+  "lon": -3.553817
+ },
+ {
+  "name": "Bureau sureté fouille orange",
+  "type": "point_of_interest",
+  "lat": 48.264805,
+  "lon": -3.556053
+ },
+ {
+  "name": "Bureau sécurité IS 1",
+  "type": "point_of_interest",
+  "lat": 48.27007,
+  "lon": -3.556566
+ },
+ {
+  "name": "Bénévoles",
+  "type": "point_of_interest",
+  "lat": 48.270664,
+  "lon": -3.554864
+ },
+ {
+  "name": "Calipage",
+  "type": "point_of_interest",
+  "lat": 48.277506,
+  "lon": -3.552028
+ },
+ {
+  "name": "Camping 4 (zone de vie)",
+  "type": "point_of_interest",
+  "lat": 48.27184,
+  "lon": -3.549963
+ },
+ {
+  "name": "Camping Maîtres-Chiens (A2SI) - Centre canin",
+  "type": "point_of_interest",
+  "lat": 48.267118,
+  "lon": -3.555367
+ },
+ {
+  "name": "Camping PSH",
+  "type": "point_of_interest",
+  "lat": 48.268083,
+  "lon": -3.55491
+ },
+ {
+  "name": "Camping PSMED",
+  "type": "point_of_interest",
+  "lat": 48.268596,
+  "lon": -3.555729
+ },
+ {
+  "name": "Camping bénévoles",
+  "type": "point_of_interest",
+  "lat": 48.2651,
+  "lon": -3.558688
+ },
+ {
+  "name": "Camping bénévoles 1",
+  "type": "point_of_interest",
+  "lat": 48.265037,
+  "lon": -3.559447
+ },
+ {
+  "name": "Camping bénévoles 2",
+  "type": "point_of_interest",
+  "lat": 48.26487,
+  "lon": -3.560418
+ },
+ {
+  "name": "Camping bénévoles 3",
+  "type": "point_of_interest",
+  "lat": 48.264009,
+  "lon": -3.560101
+ },
+ {
+  "name": "Camping bénévoles 4",
+  "type": "point_of_interest",
+  "lat": 48.266169,
+  "lon": -3.557526
+ },
+ {
+  "name": "Camping bénévoles ADEEC + PLB",
+  "type": "point_of_interest",
+  "lat": 48.264255,
+  "lon": -3.559281
+ },
+ {
+  "name": "Camping sûreté",
+  "type": "point_of_interest",
+  "lat": 48.268208,
+  "lon": -3.554415
+ },
+ {
+  "name": "Camping sûreté",
+  "type": "point_of_interest",
+  "lat": 48.268317,
+  "lon": -3.55302
+ },
+ {
+  "name": "Camping sûreté",
+  "type": "point_of_interest",
+  "lat": 48.268721,
+  "lon": -3.553122
+ },
+ {
+  "name": "Camping équipe 1",
+  "type": "point_of_interest",
+  "lat": 48.272897,
+  "lon": -3.552071
+ },
+ {
+  "name": "Camping équipe 2",
+  "type": "point_of_interest",
+  "lat": 48.274739,
+  "lon": -3.551073
+ },
+ {
+  "name": "Camping équipe déco",
+  "type": "point_of_interest",
+  "lat": 48.27279,
+  "lon": -3.553099
+ },
+ {
+  "name": "Campings festivaliers",
+  "type": "point_of_interest",
+  "lat": 48.272611,
+  "lon": -3.545526
+ },
+ {
+  "name": "Catering IME",
+  "type": "point_of_interest",
+  "lat": 48.2683,
+  "lon": -3.556157
+ },
+ {
+  "name": "Catering Persivien",
+  "type": "point_of_interest",
+  "lat": 48.271199,
+  "lon": -3.550829
+ },
+ {
+  "name": "Catering Production",
+  "type": "point_of_interest",
+  "lat": 48.27322,
+  "lon": -3.55896
+ },
+ {
+  "name": "Catering artistes",
+  "type": "point_of_interest",
+  "lat": 48.272002,
+  "lon": -3.560883
+ },
+ {
+  "name": "Centre d'accréditation",
+  "type": "point_of_interest",
+  "lat": 48.273982,
+  "lon": -3.533499
+ },
+ {
+  "name": "Chambres de commerce",
+  "type": "point_of_interest",
+  "lat": 48.274104,
+  "lon": -3.559274
+ },
+ {
+  "name": "Check Point Artistes (Accueil artistes)",
+  "type": "point_of_interest",
+  "lat": 48.270455,
+  "lon": -3.562416
+ },
+ {
+  "name": "Château de Kerampuilh",
+  "type": "point_of_interest",
+  "lat": 48.272515,
+  "lon": -3.553551
+ },
+ {
+  "name": "Cinéma Le Grand Bleu",
+  "type": "point_of_interest",
+  "lat": 48.273227,
+  "lon": -3.561032
+ },
+ {
+  "name": "Citroën",
+  "type": "point_of_interest",
+  "lat": 48.277124,
+  "lon": -3.553857
+ },
+ {
+  "name": "Collège Beg Avel",
+  "type": "point_of_interest",
+  "lat": 48.280844,
+  "lon": -3.550719
+ },
+ {
+  "name": "Communication / Presse / Réseaux sociaux",
+  "type": "point_of_interest",
+  "lat": 48.271967,
+  "lon": -3.560136
+ },
+ {
+  "name": "Coordination sûreté",
+  "type": "point_of_interest",
+  "lat": 48.271061,
+  "lon": -3.550896
+ },
+ {
+  "name": "Deezer / Stand partenaire",
+  "type": "point_of_interest",
+  "lat": 48.269459,
+  "lon": -3.558519
+ },
+ {
+  "name": "Direction",
+  "type": "point_of_interest",
+  "lat": 48.271886,
+  "lon": -3.561359
+ },
+ {
+  "name": "Disque d'Argent (VIP)",
+  "type": "point_of_interest",
+  "lat": 48.271783,
+  "lon": -3.55912
+ },
+ {
+  "name": "Disque d'Or (VIP)",
+  "type": "point_of_interest",
+  "lat": 48.272631,
+  "lon": -3.561185
+ },
+ {
+  "name": "Disque de Diamant (VIP)",
+  "type": "point_of_interest",
+  "lat": 48.273189,
+  "lon": -3.560531
+ },
+ {
+  "name": "Disque de Platine (VIP)",
+  "type": "point_of_interest",
+  "lat": 48.2731,
+  "lon": -3.561282
+ },
+ {
+  "name": "Distribution Lait / Rés'Agri",
+  "type": "point_of_interest",
+  "lat": 48.271503,
+  "lon": -3.550383
+ },
+ {
+  "name": "Dropzone / héliport Gendarmerie",
+  "type": "point_of_interest",
+  "lat": 48.27928,
+  "lon": -3.548541
+ },
+ {
+  "name": "Décathlon",
+  "type": "point_of_interest",
+  "lat": 48.277502,
+  "lon": -3.555059
+ },
+ {
+  "name": "Déconsigne (Esplanade)",
+  "type": "point_of_interest",
+  "lat": 48.271385,
+  "lon": -3.555489
+ },
+ {
+  "name": "Décoration",
+  "type": "point_of_interest",
+  "lat": 48.27303,
+  "lon": -3.553197
+ },
+ {
+  "name": "Délaissé communal / Déchetterie",
+  "type": "point_of_interest",
+  "lat": 48.270026,
+  "lon": -3.54893
+ },
+ {
+  "name": "Dépôt",
+  "type": "point_of_interest",
+  "lat": 48.27074,
+  "lon": -3.550639
+ },
+ {
+  "name": "Dépôt Ahès",
+  "type": "point_of_interest",
+  "lat": 48.284467,
+  "lon": -3.554555
+ },
+ {
+  "name": "EPHAD de Persivien",
+  "type": "point_of_interest",
+  "lat": 48.273968,
+  "lon": -3.55478
+ },
+ {
+  "name": "Engie / Stand partenaire (Park)",
+  "type": "point_of_interest",
+  "lat": 48.272226,
+  "lon": -3.555697
+ },
+ {
+  "name": "Espace Glenmor",
+  "type": "point_of_interest",
+  "lat": 48.273182,
+  "lon": -3.561386
+ },
+ {
+  "name": "Espace Gwernig",
+  "type": "point_of_interest",
+  "lat": 48.271672,
+  "lon": -3.55765
+ },
+ {
+  "name": "Espace Jean-Philippe Quignon / Dépendances de Persivien",
+  "type": "point_of_interest",
+  "lat": 48.270886,
+  "lon": -3.550322
+ },
+ {
+  "name": "Espace culturel et Maison Leclerc",
+  "type": "point_of_interest",
+  "lat": 48.283371,
+  "lon": -3.562499
+ },
+ {
+  "name": "Espace enfants",
+  "type": "point_of_interest",
+  "lat": 48.270855,
+  "lon": -3.557433
+ },
+ {
+  "name": "Esplanade (zone publique)",
+  "type": "point_of_interest",
+  "lat": 48.270762,
+  "lon": -3.556282
+ },
+ {
+  "name": "Fouilles A (entrées mauves non-campeurs)",
+  "type": "point_of_interest",
+  "lat": 48.274239,
+  "lon": -3.559954
+ },
+ {
+  "name": "Fouilles B (entrées mauves non-campeurs)",
+  "type": "point_of_interest",
+  "lat": 48.275253,
+  "lon": -3.558546
+ },
+ {
+  "name": "Fouilles C (entrées mauves non-campeurs)",
+  "type": "point_of_interest",
+  "lat": 48.275383,
+  "lon": -3.557682
+ },
+ {
+  "name": "Fouilles D (entrées orange)",
+  "type": "point_of_interest",
+  "lat": 48.264602,
+  "lon": -3.556234
+ },
+ {
+  "name": "Fouilles VIP",
+  "type": "point_of_interest",
+  "lat": 48.273666,
+  "lon": -3.56214
+ },
+ {
+  "name": "Fouilles campings (entrées mauves campeurs)",
+  "type": "point_of_interest",
+  "lat": 48.276205,
+  "lon": -3.54739
+ },
+ {
+  "name": "Gare routière et ferroviaire de Carhaix-Plouguer",
+  "type": "point_of_interest",
+  "lat": 48.278381,
+  "lon": -3.561834
+ },
+ {
+  "name": "Global Charger (Village camping)",
+  "type": "point_of_interest",
+  "lat": 48.271223,
+  "lon": -3.549785
+ },
+ {
+  "name": "Gouren",
+  "type": "point_of_interest",
+  "lat": 48.272191,
+  "lon": -3.550275
+ },
+ {
+  "name": "Grall (zone publique)",
+  "type": "point_of_interest",
+  "lat": 48.269173,
+  "lon": -3.558377
+ },
+ {
+  "name": "Grand chêne",
+  "type": "point_of_interest",
+  "lat": 48.271815,
+  "lon": -3.556255
+ },
+ {
+  "name": "Gémo",
+  "type": "point_of_interest",
+  "lat": 48.276724,
+  "lon": -3.546744
+ },
+ {
+  "name": "Gîtes",
+  "type": "point_of_interest",
+  "lat": 48.273306,
+  "lon": -3.559552
+ },
+ {
+  "name": "Hébergement",
+  "type": "point_of_interest",
+  "lat": 48.273271,
+  "lon": -3.559604
+ },
+ {
+  "name": "IME",
+  "type": "point_of_interest",
+  "lat": 48.268346,
+  "lon": -3.556512
+ },
+ {
+  "name": "Jardin des Bénévoles",
+  "type": "point_of_interest",
+  "lat": 48.27079,
+  "lon": -3.554517
+ },
+ {
+  "name": "Karaez Park",
+  "type": "point_of_interest",
+  "lat": 48.27622,
+  "lon": -3.576647
+ },
+ {
+  "name": "Klub",
+  "type": "point_of_interest",
+  "lat": 48.271108,
+  "lon": -3.554852
+ },
+ {
+  "name": "Laverie Éco Charrues (gobelets)",
+  "type": "point_of_interest",
+  "lat": 48.270876,
+  "lon": -3.551323
+ },
+ {
+  "name": "Le Jardin",
+  "type": "point_of_interest",
+  "lat": 48.271133,
+  "lon": -3.554045
+ },
+ {
+  "name": "Le Longchamp",
+  "type": "point_of_interest",
+  "lat": 48.277163,
+  "lon": -3.557996
+ },
+ {
+  "name": "Le Park",
+  "type": "point_of_interest",
+  "lat": 48.272129,
+  "lon": -3.554862
+ },
+ {
+  "name": "Le dépôt",
+  "type": "point_of_interest",
+  "lat": 48.270753,
+  "lon": -3.550651
+ },
+ {
+  "name": "Leclerc Carhaix + parapharmacie",
+  "type": "point_of_interest",
+  "lat": 48.282779,
+  "lon": -3.560997
+ },
+ {
+  "name": "Logistique Alimentaire",
+  "type": "point_of_interest",
+  "lat": 48.269933,
+  "lon": -3.555711
+ },
+ {
+  "name": "Logistique Bars / régie bars",
+  "type": "point_of_interest",
+  "lat": 48.269959,
+  "lon": -3.557176
+ },
+ {
+  "name": "Logistique alimentaire",
+  "type": "point_of_interest",
+  "lat": 48.26992,
+  "lon": -3.555665
+ },
+ {
+  "name": "Logistique artistes",
+  "type": "point_of_interest",
+  "lat": 48.273846,
+  "lon": -3.560146
+ },
+ {
+  "name": "Logistique catering",
+  "type": "point_of_interest",
+  "lat": 48.26993,
+  "lon": -3.555611
+ },
+ {
+  "name": "Logistique matériel",
+  "type": "point_of_interest",
+  "lat": 48.270677,
+  "lon": -3.551096
+ },
+ {
+  "name": "Lycée Diwan",
+  "type": "point_of_interest",
+  "lat": 48.271636,
+  "lon": -3.552629
+ },
+ {
+  "name": "Lycée Paul Sérusier",
+  "type": "point_of_interest",
+  "lat": 48.279152,
+  "lon": -3.550719
+ },
+ {
+  "name": "Lycée Rosa Parks",
+  "type": "point_of_interest",
+  "lat": 48.234071,
+  "lon": -3.308703
+ },
+ {
+  "name": "MAS (Maison d'Accueil Spécialisée)",
+  "type": "point_of_interest",
+  "lat": 48.272725,
+  "lon": -3.549035
+ },
+ {
+  "name": "MacDonald's",
+  "type": "point_of_interest",
+  "lat": 48.277349,
+  "lon": -3.5528
+ },
+ {
+  "name": "Maison des Jeux d'Adresse (MJA / MDJA)",
+  "type": "point_of_interest",
+  "lat": 48.269376,
+  "lon": -3.55574
+ },
+ {
+  "name": "Massage Klub",
+  "type": "point_of_interest",
+  "lat": 48.270978,
+  "lon": -3.554728
+ },
+ {
+  "name": "Moneiz",
+  "type": "point_of_interest",
+  "lat": 48.270494,
+  "lon": -3.557332
+ },
+ {
+  "name": "Moneiz Campings",
+  "type": "point_of_interest",
+  "lat": 48.271432,
+  "lon": -3.549847
+ },
+ {
+  "name": "Moneiz Central",
+  "type": "point_of_interest",
+  "lat": 48.27055,
+  "lon": -3.557234
+ },
+ {
+  "name": "Moneiz VIP",
+  "type": "point_of_interest",
+  "lat": 48.271488,
+  "lon": -3.558921
+ },
+ {
+  "name": "Moneiz comptage",
+  "type": "point_of_interest",
+  "lat": 48.270533,
+  "lon": -3.557349
+ },
+ {
+  "name": "Nouvelle entrée parking PSH",
+  "type": "point_of_interest",
+  "lat": 48.267509,
+  "lon": -3.557296
+ },
+ {
+  "name": "Noz Kamp",
+  "type": "point_of_interest",
+  "lat": 48.269153,
+  "lon": -3.554237
+ },
+ {
+  "name": "Ouest-France / Stand partenaire (Park)",
+  "type": "point_of_interest",
+  "lat": 48.272288,
+  "lon": -3.555578
+ },
+ {
+  "name": "PC Informatique",
+  "type": "point_of_interest",
+  "lat": 48.26785,
+  "lon": -3.55669
+ },
+ {
+  "name": "PC Nettoyage",
+  "type": "point_of_interest",
+  "lat": 48.26871,
+  "lon": -3.556521
+ },
+ {
+  "name": "PC Nettoyage",
+  "type": "point_of_interest",
+  "lat": 48.268691,
+  "lon": -3.556451
+ },
+ {
+  "name": "PC Nettoyage Camping",
+  "type": "point_of_interest",
+  "lat": 48.271011,
+  "lon": -3.55011
+ },
+ {
+  "name": "PC Protection Civile",
+  "type": "point_of_interest",
+  "lat": 48.27122,
+  "lon": -3.550909
+ },
+ {
+  "name": "PCMS - 911 & Pôle Analyse et Anticipation",
+  "type": "point_of_interest",
+  "lat": 48.271154,
+  "lon": -3.550901
+ },
+ {
+  "name": "PCO",
+  "type": "point_of_interest",
+  "lat": 48.279009,
+  "lon": -3.55176
+ },
+ {
+  "name": "PSMED",
+  "type": "point_of_interest",
+  "lat": 48.268302,
+  "lon": -3.557421
+ },
+ {
+  "name": "Parking PSH",
+  "type": "point_of_interest",
+  "lat": 48.267169,
+  "lon": -3.556168
+ },
+ {
+  "name": "Parking Poul Riou (ex parking bénévoles)",
+  "type": "point_of_interest",
+  "lat": 48.268848,
+  "lon": -3.549163
+ },
+ {
+  "name": "Parking Production",
+  "type": "point_of_interest",
+  "lat": 48.268716,
+  "lon": -3.561668
+ },
+ {
+  "name": "Parking des Musiciennes (Musiciens)",
+  "type": "point_of_interest",
+  "lat": 48.275317,
+  "lon": -3.559871
+ },
+ {
+  "name": "Parking équipe",
+  "type": "point_of_interest",
+  "lat": 48.270069,
+  "lon": -3.550612
+ },
+ {
+  "name": "Parkings (équipe)",
+  "type": "point_of_interest",
+  "lat": 48.267427,
+  "lon": -3.556064
+ },
+ {
+  "name": "Partenariats / mécénats",
+  "type": "point_of_interest",
+  "lat": 48.272095,
+  "lon": -3.559675
+ },
+ {
+  "name": "Pelouse VIP",
+  "type": "point_of_interest",
+  "lat": 48.271297,
+  "lon": -3.559763
+ },
+ {
+  "name": "Petit-déjeuner Noz Kamp",
+  "type": "point_of_interest",
+  "lat": 48.269934,
+  "lon": -3.554666
+ },
+ {
+  "name": "Pharmacie Cabon-Birrien",
+  "type": "point_of_interest",
+  "lat": 48.275104,
+  "lon": -3.581813
+ },
+ {
+  "name": "Pharmacie Ker Ahes",
+  "type": "point_of_interest",
+  "lat": 48.282115,
+  "lon": -3.562295
+ },
+ {
+  "name": "Pharmacie Kerouedan",
+  "type": "point_of_interest",
+  "lat": 48.276322,
+  "lon": -3.572792
+ },
+ {
+  "name": "Pharmacie de Kerven",
+  "type": "point_of_interest",
+  "lat": 48.277868,
+  "lon": -3.555896
+ },
+ {
+  "name": "Piscine",
+  "type": "point_of_interest",
+  "lat": 48.274132,
+  "lon": -3.556378
+ },
+ {
+  "name": "Plateforme PSH Glenmor",
+  "type": "point_of_interest",
+  "lat": 48.271097,
+  "lon": -3.561464
+ },
+ {
+  "name": "Plateforme PSH Grall",
+  "type": "point_of_interest",
+  "lat": 48.268932,
+  "lon": -3.558413
+ },
+ {
+  "name": "Plateforme PSH Kerouac",
+  "type": "point_of_interest",
+  "lat": 48.270375,
+  "lon": -3.560431
+ },
+ {
+  "name": "Plateforme PSH Terrasses",
+  "type": "point_of_interest",
+  "lat": 48.271254,
+  "lon": -3.559683
+ },
+ {
+  "name": "Plateforme logistique Logistique Alimentaire et Catering",
+  "type": "point_of_interest",
+  "lat": 48.269847,
+  "lon": -3.555869
+ },
+ {
+  "name": "Plateforme logistique Régie bars",
+  "type": "point_of_interest",
+  "lat": 48.269833,
+  "lon": -3.557028
+ },
+ {
+  "name": "Point Vert",
+  "type": "point_of_interest",
+  "lat": 48.273562,
+  "lon": -3.564754
+ },
+ {
+  "name": "Point café Dépôt",
+  "type": "point_of_interest",
+  "lat": 48.271018,
+  "lon": -3.550407
+ },
+ {
+  "name": "Point café MJA",
+  "type": "point_of_interest",
+  "lat": 48.269057,
+  "lon": -3.555791
+ },
+ {
+  "name": "Point infos / Accueil enfants",
+  "type": "point_of_interest",
+  "lat": 48.2708,
+  "lon": -3.557335
+ },
+ {
+  "name": "Point infos site",
+  "type": "point_of_interest",
+  "lat": 48.270785,
+  "lon": -3.55728
+ },
+ {
+  "name": "Pont PoulRiou",
+  "type": "point_of_interest",
+  "lat": 48.26904,
+  "lon": -3.55059
+ },
+ {
+  "name": "Pose-Bracelets bénévoles gare",
+  "type": "point_of_interest",
+  "lat": 48.278306,
+  "lon": -3.562371
+ },
+ {
+  "name": "Pose-bracelets mauve",
+  "type": "point_of_interest",
+  "lat": 48.274463,
+  "lon": -3.558508
+ },
+ {
+  "name": "Programmation",
+  "type": "point_of_interest",
+  "lat": 48.271931,
+  "lon": -3.561416
+ },
+ {
+  "name": "Protection Civile (logistique)",
+  "type": "point_of_interest",
+  "lat": 48.273971,
+  "lon": -3.559471
+ },
+ {
+  "name": "Prépa sandwichs",
+  "type": "point_of_interest",
+  "lat": 48.26823,
+  "lon": -3.556872
+ },
+ {
+  "name": "Pépinière d'entreprises",
+  "type": "point_of_interest",
+  "lat": 48.274032,
+  "lon": -3.559635
+ },
+ {
+  "name": "QG Protection Civile",
+  "type": "point_of_interest",
+  "lat": 48.279233,
+  "lon": -3.54561
+ },
+ {
+  "name": "QG sûreté (Vestiaires)",
+  "type": "point_of_interest",
+  "lat": 48.267871,
+  "lon": -3.55464
+ },
+ {
+  "name": "Renault",
+  "type": "point_of_interest",
+  "lat": 48.276642,
+  "lon": -3.548579
+ },
+ {
+  "name": "Régie Camping",
+  "type": "point_of_interest",
+  "lat": 48.271944,
+  "lon": -3.551737
+ },
+ {
+  "name": "Régie Gaz",
+  "type": "point_of_interest",
+  "lat": 48.270992,
+  "lon": -3.550758
+ },
+ {
+  "name": "Régie Gwernig",
+  "type": "point_of_interest",
+  "lat": 48.272206,
+  "lon": -3.558231
+ },
+ {
+  "name": "Régie Village Entreprises",
+  "type": "point_of_interest",
+  "lat": 48.272349,
+  "lon": -3.558396
+ },
+ {
+  "name": "Régie artistiques (scènes)",
+  "type": "point_of_interest",
+  "lat": 48.271827,
+  "lon": -3.560879
+ },
+ {
+  "name": "Régie camping entrée camping Gémo",
+  "type": "point_of_interest",
+  "lat": 48.276012,
+  "lon": -3.547211
+ },
+ {
+  "name": "Régie plomberie",
+  "type": "point_of_interest",
+  "lat": 48.270976,
+  "lon": -3.550872
+ },
+ {
+  "name": "Régie plomberie (exploitation)",
+  "type": "point_of_interest",
+  "lat": 48.269426,
+  "lon": -3.555492
+ },
+ {
+  "name": "Régie resto",
+  "type": "point_of_interest",
+  "lat": 48.271374,
+  "lon": -3.55845
+ },
+ {
+  "name": "Régie scène 1 (Glenmor)",
+  "type": "point_of_interest",
+  "lat": 48.271834,
+  "lon": -3.560958
+ },
+ {
+  "name": "Régie scène 2 (Kerouac)",
+  "type": "point_of_interest",
+  "lat": 48.269559,
+  "lon": -3.560431
+ },
+ {
+  "name": "Régie scène 3 (Grall)",
+  "type": "point_of_interest",
+  "lat": 48.268367,
+  "lon": -3.558032
+ },
+ {
+  "name": "Régie technique",
+  "type": "point_of_interest",
+  "lat": 48.269185,
+  "lon": -3.556282
+ },
+ {
+  "name": "Régie technique",
+  "type": "point_of_interest",
+  "lat": 48.269451,
+  "lon": -3.556035
+ },
+ {
+  "name": "Régie élec (électricité)",
+  "type": "point_of_interest",
+  "lat": 48.270721,
+  "lon": -3.550212
+ },
+ {
+  "name": "Réserve d'eau",
+  "type": "point_of_interest",
+  "lat": 48.272463,
+  "lon": -3.556046
+ },
+ {
+  "name": "SDIS / caserne des pompiers",
+  "type": "point_of_interest",
+  "lat": 48.273779,
+  "lon": -3.558599
+ },
+ {
+  "name": "Salle des halles",
+  "type": "point_of_interest",
+  "lat": 48.277399,
+  "lon": -3.57392
+ },
+ {
+  "name": "Semi Régie Resto",
+  "type": "point_of_interest",
+  "lat": 48.269364,
+  "lon": -3.559361
+ },
+ {
+  "name": "Signalétique",
+  "type": "point_of_interest",
+  "lat": 48.270975,
+  "lon": -3.55044
+ },
+ {
+  "name": "Social",
+  "type": "point_of_interest",
+  "lat": 48.273289,
+  "lon": -3.559493
+ },
+ {
+  "name": "Sombrero (Village)",
+  "type": "point_of_interest",
+  "lat": 48.272352,
+  "lon": -3.559963
+ },
+ {
+  "name": "Sombrero (bungalow Glenmor)",
+  "type": "point_of_interest",
+  "lat": 48.271844,
+  "lon": -3.560407
+ },
+ {
+  "name": "Sombrero (bungalow Grall)",
+  "type": "point_of_interest",
+  "lat": 48.268474,
+  "lon": -3.558412
+ },
+ {
+  "name": "Sombrero (bungalow Kerouac)",
+  "type": "point_of_interest",
+  "lat": 48.269652,
+  "lon": -3.559871
+ },
+ {
+  "name": "Stade Charles Pinson (Dropzone)",
+  "type": "point_of_interest",
+  "lat": 48.275203,
+  "lon": -3.577445
+ },
+ {
+  "name": "Stand Label Charrues (partenaire : Espaces culturels Leclerc)",
+  "type": "point_of_interest",
+  "lat": 48.269573,
+  "lon": -3.558257
+ },
+ {
+  "name": "Sécurité Routière Sortie Mauve",
+  "type": "point_of_interest",
+  "lat": 48.274477,
+  "lon": -3.55832
+ },
+ {
+  "name": "Sécurité Routière Sortie Orange",
+  "type": "point_of_interest",
+  "lat": 48.266053,
+  "lon": -3.555762
+ },
+ {
+  "name": "Sécurité incendie",
+  "type": "point_of_interest",
+  "lat": 48.26765,
+  "lon": -3.557009
+ },
+ {
+  "name": "Sûreté / Pose Bracelets Gémo",
+  "type": "point_of_interest",
+  "lat": 48.275776,
+  "lon": -3.547231
+ },
+ {
+  "name": "Terrain de tennis",
+  "type": "point_of_interest",
+  "lat": 48.274091,
+  "lon": -3.555611
+ },
+ {
+  "name": "Terrasse VIP 1",
+  "type": "point_of_interest",
+  "lat": 48.271215,
+  "lon": -3.559565
+ },
+ {
+  "name": "Terrasse VIP 2",
+  "type": "point_of_interest",
+  "lat": 48.271204,
+  "lon": -3.559452
+ },
+ {
+  "name": "Toyota",
+  "type": "point_of_interest",
+  "lat": 48.274087,
+  "lon": -3.562593
+ },
+ {
+  "name": "Transport artistes",
+  "type": "point_of_interest",
+  "lat": 48.271,
+  "lon": -3.561971
+ },
+ {
+  "name": "Village Camping",
+  "type": "point_of_interest",
+  "lat": 48.270997,
+  "lon": -3.549445
+ },
+ {
+  "name": "Village entreprises (VIP)",
+  "type": "point_of_interest",
+  "lat": 48.272275,
+  "lon": -3.559291
+ },
+ {
+  "name": "Village presse ou Village médias",
+  "type": "point_of_interest",
+  "lat": 48.271956,
+  "lon": -3.559863
+ },
+ {
+  "name": "VnB",
+  "type": "point_of_interest",
+  "lat": 48.272322,
+  "lon": -3.567258
+ },
+ {
+  "name": "Voie verte (campings)",
+  "type": "point_of_interest",
+  "lat": 48.271097,
+  "lon": -3.551749
+ },
+ {
+  "name": "Voie verte / parking PSH structures",
+  "type": "point_of_interest",
+  "lat": 48.269448,
+  "lon": -3.563154
+ },
+ {
+  "name": "WeFit",
+  "type": "point_of_interest",
+  "lat": 48.272043,
+  "lon": -3.568521
+ },
+ {
+  "name": "Weezevent (QG)",
+  "type": "point_of_interest",
+  "lat": 48.270678,
+  "lon": -3.557351
+ },
+ {
+  "name": "Weezevent - bureau entrées mauves",
+  "type": "point_of_interest",
+  "lat": 48.274466,
+  "lon": -3.558436
+ },
+ {
+  "name": "Weldom",
+  "type": "point_of_interest",
+  "lat": 48.276506,
+  "lon": -3.545365
+ },
+ {
+  "name": "Zone de vie ADEEC",
+  "type": "point_of_interest",
+  "lat": 48.264298,
+  "lon": -3.558728
+ },
+ {
+  "name": "Zone de vie camping bénévoles",
+  "type": "point_of_interest",
+  "lat": 48.264452,
+  "lon": -3.558846
+ },
+ {
+  "name": "Zone douches Campings festivaliers",
+  "type": "point_of_interest",
+  "lat": 48.271345,
+  "lon": -3.551066
+ },
+ {
+  "name": "barrière rouge-grise",
+  "type": "point_of_interest",
+  "lat": 48.270403,
+  "lon": -3.562177
+ },
+ {
+  "name": "École Huella",
+  "type": "point_of_interest",
+  "lat": 48.276142,
+  "lon": -3.569784
+ },
+ {
+  "name": "École Persivien",
+  "type": "point_of_interest",
+  "lat": 48.273368,
+  "lon": -3.550869
+ },
+ {
+  "name": "École République",
+  "type": "point_of_interest",
+  "lat": 48.27561,
+  "lon": -3.576114
+ },
+ {
+  "name": "École de Kerven",
+  "type": "point_of_interest",
+  "lat": 48.278763,
+  "lon": -3.554302
+ },
+ {
+  "name": "Axe rouge principal",
+  "type": "red_axis",
+  "lat": 48.271677,
+  "lon": -3.562893
+ },
+ {
+  "name": "Loges Glenmor",
+  "type": "stage",
+  "lat": 48.272031,
+  "lon": -3.561175
+ },
+ {
+  "name": "Loges Grall",
+  "type": "stage",
+  "lat": 48.268066,
+  "lon": -3.557882
+ },
+ {
+  "name": "Loges Gwernig",
+  "type": "stage",
+  "lat": 48.272396,
+  "lon": -3.557667
+ },
+ {
+  "name": "Loges Kerouac",
+  "type": "stage",
+  "lat": 48.26953,
+  "lon": -3.56001
+ },
+ {
+  "name": "Scène Glenmor (scène 1)",
+  "type": "stage",
+  "lat": 48.271639,
+  "lon": -3.56098
+ },
+ {
+  "name": "Scène Grall (scène 3)",
+  "type": "stage",
+  "lat": 48.268524,
+  "lon": -3.558169
+ },
+ {
+  "name": "Scène Gwernig (scène 4)",
+  "type": "stage",
+  "lat": 48.272008,
+  "lon": -3.557985
+ },
+ {
+  "name": "Scène Kerouac (scène 2)",
+  "type": "stage",
+  "lat": 48.269782,
+  "lon": -3.560251
+ },
+ {
+  "name": "WC - Zone sanitaire n°1",
+  "type": "toilets",
+  "lat": 48.271141,
+  "lon": -3.559104
+ },
+ {
+  "name": "WC - Zone sanitaire n°2",
+  "type": "toilets",
+  "lat": 48.272162,
+  "lon": -3.557096
+ },
+ {
+  "name": "WC - Zone sanitaire n°3",
+  "type": "toilets",
+  "lat": 48.27066,
+  "lon": -3.557702
+ },
+ {
+  "name": "WC - Zone sanitaire n°4",
+  "type": "toilets",
+  "lat": 48.269241,
+  "lon": -3.559306
+ },
+ {
+  "name": "WC - Zone sanitaire n°5",
+  "type": "toilets",
+  "lat": 48.269729,
+  "lon": -3.559326
+ },
+ {
+  "name": "WC - Zone sanitaire n°6",
+  "type": "toilets",
+  "lat": 48.270324,
+  "lon": -3.561626
+ },
+ {
+  "name": "WC - Zone sanitaire n°7",
+  "type": "toilets",
+  "lat": 48.271461,
+  "lon": -3.555001
+ },
+ {
+  "name": "Gare de Carhaix",
+  "type": "train_station",
+  "lat": 48.278002,
+  "lon": -3.562217
+ },
+ {
+  "name": "Gare de Guingamp",
+  "type": "train_station",
+  "lat": 48.555659,
+  "lon": -3.143343
+ },
+ {
+  "name": "IME",
+  "type": "zone",
+  "lat": 48.268214,
+  "lon": -3.556515
+ },
+ {
+  "name": "Zone ESPLANADE",
+  "type": "zone",
+  "lat": 48.270807,
+  "lon": -3.556457
+ },
+ {
+  "name": "Zone GRAAL",
+  "type": "zone",
+  "lat": 48.269067,
+  "lon": -3.558484
+ },
+ {
+  "name": "Zone GWERNIG",
+  "type": "zone",
+  "lat": 48.271784,
+  "lon": -3.557572
+ },
+ {
+  "name": "Zone JARDIN",
+  "type": "zone",
+  "lat": 48.271058,
+  "lon": -3.553849
+ },
+ {
+  "name": "Zone PARK",
+  "type": "zone",
+  "lat": 48.272146,
+  "lon": -3.554989
+ },
+ {
+  "name": "Zone PRAIRIE",
+  "type": "zone",
+  "lat": 48.270542,
+  "lon": -3.559673
+ },
+ {
+  "name": "Stand Prévention & Réduction des Risques",
+  "type": "point_of_interest",
+  "lat": 48.271425,
+  "lon": -3.556564
+ },
+ {
+  "name": "Safe zone",
+  "type": "point_of_interest",
+  "lat": 48.271681,
+  "lon": -3.555609
+ },
+ {
+  "name": "Safe Zone campings",
+  "type": "point_of_interest",
+  "lat": 48.272238,
+  "lon": -3.551795
+ },
+ {
+  "name": "Sanitaire + QG sûreté (ADS intérieur, Welcome, IS)",
+  "type": "point_of_interest",
+  "lat": 48.267871,
+  "lon": -3.55464
+ },
+ {
+  "name": "Stand partenaire / Alpine",
+  "type": "point_of_interest",
+  "lat": 48.272148,
+  "lon": -3.555826
+ },
+ {
+  "name": "Stand partenaire / BlackStore",
+  "type": "point_of_interest",
+  "lat": 48.272069,
+  "lon": -3.555967
+ },
+ {
+  "name": "Stand partenaire / Deezer",
+  "type": "point_of_interest",
+  "lat": 48.269459,
+  "lon": -3.558519
+ },
+ {
+  "name": "Stand partenaire / Engie",
+  "type": "point_of_interest",
+  "lat": 48.272212,
+  "lon": -3.555752
+ },
+ {
+  "name": "#Charrues (ashtag Charrues)",
+  "type": "point_of_interest",
+  "lat": 48.272356,
+  "lon": -3.554005
+ },
+ {
+  "name": "Accueil artistes scène 5 (Park)",
+  "type": "point_of_interest",
+  "lat": 48.270942,
+  "lon": -3.552833
+ },
+ {
+  "name": "Bureau bar Le Repère",
+  "type": "point_of_interest",
+  "lat": 48.27115,
+  "lon": -3.554616
+ },
+ {
+  "name": "Bureau bar Tavarn (Esplanade)",
+  "type": "point_of_interest",
+  "lat": 48.271418,
+  "lon": -3.556891
+ },
+ {
+  "name": "Bureau resto Jardin des Chefs",
+  "type": "point_of_interest",
+  "lat": 48.271627,
+  "lon": -3.553919
+ },
+ {
+  "name": "Bureau resto Park / Bureau Château",
+  "type": "point_of_interest",
+  "lat": 48.271877,
+  "lon": -3.55417
+ },
+ {
+  "name": "Camping sûreté (2)",
+  "type": "point_of_interest",
+  "lat": 48.268317,
+  "lon": -3.55302
+ },
+ {
+  "name": "Camping sûreté (3)",
+  "type": "point_of_interest",
+  "lat": 48.268721,
+  "lon": -3.553122
+ },
+ {
+  "name": "Espace relax bénévoles",
+  "type": "point_of_interest",
+  "lat": 48.270787,
+  "lon": -3.554747
+ },
+ {
+  "name": "Grande Roue (animation)",
+  "type": "point_of_interest",
+  "lat": 48.271012,
+  "lon": -3.555739
+ },
+ {
+  "name": "Jardin des Chefs",
+  "type": "point_of_interest",
+  "lat": 48.271411,
+  "lon": -3.553836
+ },
+ {
+  "name": "Stand partenaire / Global Charger",
+  "type": "point_of_interest",
+  "lat": 48.270809,
+  "lon": -3.555559
+ },
+ {
+  "name": "Stand partenaire / Le Télégramme",
+  "type": "point_of_interest",
+  "lat": 48.269305,
+  "lon": -3.55899
+ },
+ {
+  "name": "Stand partenaire / Ouest-France",
+  "type": "point_of_interest",
+  "lat": 48.272278,
+  "lon": -3.555617
+ },
+ {
+  "name": "Stand partenaire / Terre de Breizh",
+  "type": "point_of_interest",
+  "lat": 48.269509,
+  "lon": -3.558408
+ },
+ {
+  "name": "Stand partenaire / Transavia",
+  "type": "point_of_interest",
+  "lat": 48.271161,
+  "lon": -3.555906
+ },
+ {
+  "name": "Stand prévention / Changeons les règles",
+  "type": "point_of_interest",
+  "lat": 48.271657,
+  "lon": -3.555688
+ },
+ {
+  "name": "Stand prévention / FNE",
+  "type": "point_of_interest",
+  "lat": 48.271629,
+  "lon": -3.555619
+ },
+ {
+  "name": "Stand prévention / Office du tourisme",
+  "type": "point_of_interest",
+  "lat": 48.271643,
+  "lon": -3.555657
+ },
+ {
+  "name": "Stand prévention / Orange bleue",
+  "type": "point_of_interest",
+  "lat": 48.271709,
+  "lon": -3.555771
+ },
+ {
+  "name": "Stand prévention / Sécurité routière",
+  "type": "point_of_interest",
+  "lat": 48.271743,
+  "lon": -3.555839
+ },
+ {
+  "name": "Stand prévention / VSS - VHSS - Safe Zone site",
+  "type": "point_of_interest",
+  "lat": 48.271681,
+  "lon": -3.555727
+ },
+ {
+  "name": "Sureté A2SI",
+  "type": "point_of_interest",
+  "lat": 48.272274,
+  "lon": -3.551674
+ },
+ {
+  "name": "DJ du Park / Mortal Cobra / Scène 5",
+  "type": "point_of_interest",
+  "lat": 48.27219,
+  "lon": -3.554651
+ },
+ {
+  "name": "WakeUp Form",
+  "type": "point_of_interest",
+  "lat": 48.272043,
+  "lon": -3.568521
+ },
+ {
+  "name": "Chambres économiques",
+  "type": "point_of_interest",
+  "lat": 48.274104,
+  "lon": -3.559274
+ },
+ {
+  "name": "Containers/conteneurs déco",
+  "type": "point_of_interest",
+  "lat": 48.271439,
+  "lon": -3.556102
+ },
+ {
+  "name": "PC Nettoyage (2)",
+  "type": "point_of_interest",
+  "lat": 48.268691,
+  "lon": -3.556451
+ },
+ {
+  "name": "PCMS - Pôle opérationnel & Pôle Analyse et Anticipation",
+  "type": "point_of_interest",
+  "lat": 48.271154,
+  "lon": -3.550901
+ },
+ {
+  "name": "Régie technique (2)",
+  "type": "point_of_interest",
+  "lat": 48.269451,
+  "lon": -3.556035
+ },
+ {
+  "name": "PCMS",
+  "type": "point_of_interest",
+  "lat": 48.271099,
+  "lon": -3.550848
+ },
+ {
+  "name": "Dropzone (Hélisurface)",
+  "type": "point_of_interest",
+  "lat": 48.275867,
+  "lon": -3.577595
+ },
+ {
+  "name": "Hôpital de Carhaix",
+  "type": "point_of_interest",
+  "lat": 48.273061,
+  "lon": -3.579408
+ }
+]
