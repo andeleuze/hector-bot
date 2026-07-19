@@ -87,8 +87,8 @@ def _denied_message(chat_id: int) -> str:
 def _start_message(chat_id: int, allowed: bool) -> str:
     if allowed:
         return (
-            "👋 Salut la Protec ! Je suis Hector, de la cellule Analyse & "
-            "Anticipation. Je localise les structures du site (poste de "
+            "👋 Salut la Protec ! Je suis Hector, de la cellule Analyse et "
+            "Anticipation des Vieilles Charrues. Je localise les structures du site (poste de "
             "secours, scène, WC, parking, portail…) avec un lien Google Maps, "
             "et je connais le programme : concerts, restauration, stands pour "
             "les festivaliers, horaires du site.\n\n"
